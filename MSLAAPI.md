@@ -1,1 +1,0 @@
-This API can be used for a set of NLP tasks such as part of speech tagging, parsing, etc.
