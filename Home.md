@@ -2,14 +2,14 @@
 
 ## Group Members
 
-* Ahmet Mert Yavuz
-* Berk Erol
+* [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
+* [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
 * Beyza Gül Gürbüz
 * Çağlar Hızlı
 * İsmail Levent Baş
 * Mehmet Köse
 * Umut Barış Öztunç
-* Tuna Kağan Yılmaz
+* [Tuna Kağan Yılmaz](https://github.com/tkyilmaz/cmpe352/wiki)
 
 ## Meeting Notes
 
