@@ -14,3 +14,6 @@
 ## Meeting Notes
 
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-1)
+
+## APIs
+In computer programming, an application programming interface (API) is a set of subroutine definitions, protocols, and tools for building application software. [Wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface)
