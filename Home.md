@@ -19,3 +19,4 @@
 In computer programming, an application programming interface (API) is a set of subroutine definitions, protocols, and tools for building application software. ([Wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface))
 
 * [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
+* [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
