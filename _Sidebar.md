@@ -1,6 +1,6 @@
 **Members**
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
-* Berk Erol
+* [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
 * Beyza Gül Gürbüz
 * Çağlar Hızlı
 * İsmail Levent Baş
