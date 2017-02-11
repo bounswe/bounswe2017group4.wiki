@@ -7,11 +7,14 @@
 **Time:** 17.00
 
 ## Participants:
-* Tuna Kağan Yılmaz
-* Beyza Gül Gürbüz
-* Ahmet Mert Yavuz
-* Berk Erol 
-* Mehmet Köse
+[x] Ahmet Mert Yavuz
+[x] Berk Erol 
+[x] Beyza Gül Gürbüz
+[ ] Çağlar Hızlı
+[ ] İsmail Levent Baş
+[x] Mehmet Köse
+[ ] Umut Barış Öztunç
+[x] Tuna Kağan Yılmaz
 
 ## Objectives:
 * Introductions
