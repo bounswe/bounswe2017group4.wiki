@@ -1,0 +1,21 @@
+This is a commercial API whose pricing is based on the number of hits per month. A "hit" is defined to be a single task run on the API. For instance, if you run language detection and entity extraction on a document, that makes 2 hits. The API provides a rich collection of NLP tasks. However, two of the most common, parsing and part of speech tagging, are not among them.
+
+The argument to its methods can be supplied in the form of string or URL.
+
+You can run the following tasks on a document:
+
+* Classification
+* Classification by Taxonomy
+* Sentiment Analysis
+* Aspect-based Sentiment Analysis
+* Entity Extraction
+* Concept Extraction
+* Summarization
+* Article Extraction
+* Image Tagging
+* Hashtag Suggestion
+* Language Detection
+* Microformat Extraction
+* Related Phrases
+* Semantic Labeling
+* Combined Calls
