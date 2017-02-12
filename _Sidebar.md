@@ -5,7 +5,7 @@
 * Beyza Gül Gürbüz
 * Çağlar Hızlı
 * İsmail Levent Baş
-* Mehmet Köse
+* [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
 * Umut Barış Öztunç
 * [Tuna Kağan Yılmaz](https://github.com/tkyilmaz/cmpe352/wiki)
 
