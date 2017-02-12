@@ -7,6 +7,6 @@ I am a junior Computer Engineering student at Boğaziçi University, Istanbul.
 * Python
 
 ## Contact Me
-* [gul.gurbuz@boun.edu.tr](gul.gurbuz@boun.edu.tr) 
+* [gul.gurbuz@boun.edu.tr](mailto:gul.gurbuz@boun.edu.tr) 
 
-* [beygrbz@gmail.com](beygrbz@gmail.com)
+* [beygrbz@gmail.com](mailto:beygrbz@gmail.com)
