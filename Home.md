@@ -11,12 +11,12 @@ In computer programming, an application programming interface (API) is a set of 
 
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
 * [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
-* Beyza Gül Gürbüz
+* [Beyza Gül Gürbüz](https://github.com/bounswe/bounswe2017group4/wiki/Beyza-Gül-Gürbüz)
 * Çağlar Hızlı
 * İsmail Levent Baş
 * [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
 * Umut Barış Öztunç
-* [Tuna Kağan Yılmaz](https://github.com/tkyilmaz/cmpe352/wiki)
+* [Tuna Kağan Yılmaz](https://github.com/tkyilmaz/cmpe352/wiki) (Communicator)
 
 ## Meeting Notes
 
