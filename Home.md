@@ -1,5 +1,11 @@
 # Welcome to the bounswe2017group4 wiki!
 
+## APIs
+In computer programming, an application programming interface (API) is a set of subroutine definitions, protocols, and tools for building application software. ([Wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface))
+
+* [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
+* [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
+
 ## Group Members
 
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
@@ -14,9 +20,3 @@
 ## Meeting Notes
 
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-1)
-
-## APIs
-In computer programming, an application programming interface (API) is a set of subroutine definitions, protocols, and tools for building application software. ([Wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface))
-
-* [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
-* [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
