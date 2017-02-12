@@ -1,3 +1,9 @@
+**APIs**
+
+* [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
+* [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
+
+
 **Group Members**
 
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
