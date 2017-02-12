@@ -13,7 +13,7 @@
 * İsmail Levent Baş
 * [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
 * Umut Barış Öztunç
-* [Tuna Kağan Yılmaz](https://github.com/bounswe2017group4/wiki/Tuna-Kagan-Yilmaz)
+* [Tuna Kağan Yılmaz](https://github.com/bounswe/bounswe2017group4/wiki/Tuna-Kagan-Yilmaz)
 
 **Meeting Notes**
 
