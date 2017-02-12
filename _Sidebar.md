@@ -12,7 +12,7 @@
 * Çağlar Hızlı
 * İsmail Levent Baş
 * [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
-* Umut Barış Öztunç
+* [Umut Barış Öztunç](https://github.com/bounswe/bounswe2017group4/wiki/Umut-Bar%C4%B1%C5%9F-%C3%96ztun%C3%A7)
 * [Tuna Kağan Yılmaz](https://github.com/bounswe/bounswe2017group4/wiki/Tuna-Kagan-Yilmaz)
 
 **Meeting Notes**
