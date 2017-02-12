@@ -2,7 +2,7 @@
 
 * [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
 * [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
-
+* [OPENMP API](https://github.com/bounswe/bounswe2017group4/wiki/OPENMP-API)
 
 **Group Members**
 
