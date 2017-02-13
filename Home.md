@@ -2,7 +2,6 @@
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
-* [OPENMP API](https://github.com/bounswe/bounswe2017group4/wiki/OPENMP-API)
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
 * [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
 
