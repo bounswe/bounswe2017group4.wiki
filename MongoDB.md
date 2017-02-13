@@ -10,3 +10,5 @@ MongoDB features:
 * Load balancing - sharding is the method used to allow MongoDB to scale horizontally, meaning that data will be distributed and split into ranges and then stored in different shards which can be located in different servers. Shard keys are used to determine how the data will be distributed.
 * Aggregation - MapReduce can be applied to enable batch processing of data as well as perform aggregation operations.
 * File storage - MongoDB can be used as file system which makes use of the above functions and acting in a distributed manner through sharding.
+
+Homepage: [MongoDB] (https://www.mongodb.com)
