@@ -1,0 +1,3 @@
+This API was developed by ProjectHax to allow people to develop plugins for their phBot software. phBot is an autonomous bot for Silkroad Online which is one of the most popular MMORPG games. Users now can develop all kinds of plugins in python by using this API. This API allows people to analyze/inject packets send/received. It also offers lots of phBot related in-game functions like getting character/environment data and activating/deactivating futures of phBot.
+
+API Page: [phBot Plugin API](https://plugins.phbot.org/)
