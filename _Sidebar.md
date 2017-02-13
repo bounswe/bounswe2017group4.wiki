@@ -1,6 +1,7 @@
 **APIs**
 
 * [API.AI](https://github.com/bounswe/bounswe2017group4/wiki/API.AI)
+* [Java Speech API](https://github.com/bounswe/bounswe2017group4/wiki/Java-Speech-API)
 * [Microsoft Computer Vision API](https://github.com/bounswe/bounswe2017group4/wiki/Microsoft-Computer-Vision-API)
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
 * [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
