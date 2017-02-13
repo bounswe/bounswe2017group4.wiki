@@ -2,6 +2,7 @@
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
+* [API.AI](https://github.com/bounswe/bounswe2017group4/wiki/API.AI)
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
 * [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
 
