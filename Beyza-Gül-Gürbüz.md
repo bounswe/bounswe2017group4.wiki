@@ -1,4 +1,4 @@
-# Beyza Gül Gürbüz
+
 I am a junior Computer Engineering student at Boğaziçi University, Istanbul.
 
 ##  Languages
