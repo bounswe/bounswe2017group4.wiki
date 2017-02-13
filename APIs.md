@@ -45,3 +45,16 @@ Some of good features:
 * Its constructs are treated as comments when sequential compilers are used.
 
 Homepage: [OpenMP](http://www.openmp.org/)
+
+### Google Books API
+
+This API is used to bring Google Books features to some website or application. Most of the things that can be done in Google Books website can be also done with this API. Such as:
+* Searching and browsing for books that match a certain query
+* Organizing and modifying an authenticated user's personal library
+* View 
+  1. metadata
+  2. availability
+  3. price
+  4. links to the preview page
+
+Homepage: [Google Books API](https://developers.google.com/books/)
