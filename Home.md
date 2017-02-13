@@ -2,9 +2,6 @@
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
-
-* [Microsoft Linguistic Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Linguistic-Analysis-API)
-* [AYLIEN Text Analysis API](https://github.com/bounswe/bounswe2017group4/wiki/Aylien-Text-Analysis-API)
 * [OPENMP API](https://github.com/bounswe/bounswe2017group4/wiki/OPENMP-API)
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
 * [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
