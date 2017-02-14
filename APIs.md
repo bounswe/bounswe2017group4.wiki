@@ -72,3 +72,18 @@ Some of its features are:
 * Can be used with various programming languages like C, C++, C#, Python and Java.
 
 Homepage: [OpenGL](https://www.opengl.org/)
+
+### Skyscanner Travel APIs
+This travel assistance API uses real-time or cached data options to check for cheapest flight routes. Its usage areas are:
+* Flights live prices
+* Flights cache prices: can browse for routes, dates and also respond in calendar format
+* Live car rental prices
+* Live hotel prices
+
+Besides, some of the features of the API:
+* RESTful API format, with JSON or XML responses available
+* Asynchronous format enabling real time price streams
+* Browse cache API allows complex queries such as: ""What's the cheapest price from New York to anywhere, anytime in the next year?
+* Supports a variety of geo formats for the use-cases leveraging geo-tagged pages
+
+Homepage: [Skyscanner Travel API] (https://skyscanner.github.io/slate/?_ga=1.104705984.172843296.1446781555#car-hire)
