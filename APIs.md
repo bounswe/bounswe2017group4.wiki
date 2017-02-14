@@ -1,6 +1,5 @@
 In computer programming, an application programming interface (API) is a set of subroutine definitions, protocols, and tools for building application software ([Wikipedia](https://en.wikipedia.org/wiki/Application_programming_interface)).
 
-
 APIs can be used in a wide range of applications from webpages to operating systems. They make it easier to develop software since they save the programmer the burden of understanding internal mechanics of the framework they intend to use. Usually, all a programmer needs to know to use an API are the arguments to pass to a procedure call, and the values returned from that call. 
 
 ### Linguistic Analysis API
@@ -12,7 +11,6 @@ Homepage: [MS Linguistic Analysis](https://www.microsoft.com/cognitive-services/
 This is a commercial API whose pricing is based on the number of hits per month. A "hit" is defined to be a single analysis run through API. For instance, if you perform language detection and entity extraction on a document, that makes 2 hits. You can run **30K/month for free**.
 
 The API provides a rich collection of NLP tasks. However, two of the most common, parsing and part of speech tagging, are not among them. Analysis tasks you can perform are the following:
-
 
 * Classification
 * Classification by Taxonomy
@@ -32,7 +30,6 @@ The API provides a rich collection of NLP tasks. However, two of the most common
 
 The argument to its methods can be supplied in the form of string or URL.
 
-
 Homepage: [AYLIEN](http://www.aylien.com/)
 
 ### OpenMP API
@@ -45,19 +42,6 @@ Some of good features:
 * Its constructs are treated as comments when sequential compilers are used.
 
 Homepage: [OpenMP](http://www.openmp.org/)
-
-### Google Books API
-
-This API is used to bring Google Books features to some website or application. Most of the things that can be done in Google Books website can be also done with this API. Such as:
-* Searching and browsing for books that match a certain query
-* Organizing and modifying an authenticated user's personal library
-* View 
-  1. metadata
-  2. availability
-  3. price
-  4. links to the preview page
-
-Homepage: [Google Books API](https://developers.google.com/books/)
 
 ### OpenGL API
 This API is used to interact with graphics processing unit(GPU) and draw 3D and 2D graphics to screen. Some of its usage areas are:
@@ -73,6 +57,19 @@ Some of its features are:
 
 Homepage: [OpenGL](https://www.opengl.org/)
 
+### Google Books API
+
+This API is used to bring Google Books features to some website or application. Most of the things that can be done in Google Books website can be also done with this API. Such as:
+* Searching and browsing for books that match a certain query
+* Organizing and modifying an authenticated user's personal library
+* View 
+  1. metadata
+  2. availability
+  3. price
+  4. links to the preview page
+
+Homepage: [Google Books API](https://developers.google.com/books/)
+
 ### Skyscanner Travel APIs
 This travel assistance API uses real-time or cached data options to check for cheapest flight routes. Its usage areas are:
 * Flights live prices
@@ -87,3 +84,25 @@ Besides, some of the features of the API:
 * Supports a variety of geo formats for the use-cases leveraging geo-tagged pages
 
 Homepage: [Skyscanner Travel API] (https://skyscanner.github.io/slate/?_ga=1.104705984.172843296.1446781555#car-hire)
+
+### API.AI
+
+API.AI is a natural language understanding platform that makes it easy for developers (and non-developers) to design and integrate intelligent and sophisticated conversational user interfaces into mobile apps, web applications, devices, and bots.
+
+With API.AI, you can create conversational scenarios within minutes, then build advanced dialogues to manage the conversation flow with the user. Once you build your agent, you can integrate it with SDKs or use our one-click integration modules. When your product is launched, it constantly improves with machine learning and can be updated in real-time based on user interactions. 
+
+**Features**
+
+* Complete Solution
+* Knowledge Included
+* Machine Learning
+* Conversation Support
+* Integrations
+* Easy to get started
+* Cross-platform support
+* Multi-lingual support
+* High Performance
+
+Homepage: [API.AI](https://api.ai/)
+
+Prepared by Berk Erol
