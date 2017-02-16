@@ -17,3 +17,4 @@
 **Meeting Notes**
 
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-1)
+* [Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-2)
