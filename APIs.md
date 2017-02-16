@@ -6,7 +6,7 @@ APIs can be used in a wide range of applications from webpages to operating syst
 1. [Java Speech API](#java-speech-api)
 2. [Linguistic Analysis API](#linguistic-analysis-api)
 3. [Aylien Text Analysis API](#aylien-text-analysis-api)
-4. [API.AI](#api.ai)
+4. [API.AI](#api-ai)
 5. [OpenMP API](#openmp-api)
 6. [OpenGL API](#opengl-api)
 7. [Google Books API](#google-books-api)
@@ -14,7 +14,8 @@ APIs can be used in a wide range of applications from webpages to operating syst
 9. [Microsoft Computer Vision API](#microsoft-computer-vision-api)
 10. [phBot Plugin API](#phbot-plugin-api)
 
-## Java Speech API <a name="java-speech-api"></a>
+<div id='java-speech-api'/>
+## Java Speech API
 
 The Java Speech API (JSAPI) is an application programming interface for cross-platform support of command and control recognizers, dictation systems, and speech synthesizers. Although JSAPI defines an interface only there are several implementations created by third parties, for example FreeTTS.
 
@@ -53,12 +54,16 @@ A grammar is an object in the Java Speech API that indicates what words a user i
 
 Prepared by Berk Erol
 
-##Linguistic Analysis API <a name="linguistic-analysis-api"></a>
+<div id='linguistic-analysis-api'/>
+##Linguistic Analysis API
+
 This API can be used for a set of NLP tasks which are part of speech tagging and parsing. It's a part of Microsoft's recent Cognitive Services. Unfortunately some APIs in this collection are not available outside West US and this one is among them. 
 
 Homepage: [MS Linguistic Analysis](https://www.microsoft.com/cognitive-services/en-us/linguistic-analysis-api)
 
-## Aylien Text Analysis API <a name="aylien-text-analysis-api"></a>
+<div id='aylien-text-analysis-api'/>
+## Aylien Text Analysis API
+
 This is a commercial API whose pricing is based on the number of hits per month. A "hit" is defined to be a single analysis run through API. For instance, if you perform language detection and entity extraction on a document, that makes 2 hits. You can run **30K/month for free**.
 
 The API provides a rich collection of NLP tasks. However, two of the most common, parsing and part of speech tagging, are not among them. Analysis tasks you can perform are the following:
@@ -83,7 +88,8 @@ The argument to its methods can be supplied in the form of string or URL.
 
 Homepage: [AYLIEN](http://www.aylien.com/)
 
-## API.AI <a name="api.ai"></a>
+<div id='api-ai'/>
+## API.AI
 
 API.AI is a natural language understanding platform that makes it easy for developers (and non-developers) to design and integrate intelligent and sophisticated conversational user interfaces into mobile apps, web applications, devices, and bots.
 
@@ -105,7 +111,8 @@ Homepage: [API.AI](https://api.ai/)
 
 Prepared by Berk Erol
 
-## OpenMP API <a name="openmp-api"></a>
+<div id='openmp-api'/>
+## OpenMP API
 
 This API supports multi-platform shared memory multiprocessing on many platforms. Compiler directives, library routine and environment variables that OpenMp consists, can influence the run-time behaviour. 
 Some of good features:
@@ -116,7 +123,9 @@ Some of good features:
 
 Homepage: [OpenMP](http://www.openmp.org/)
 
-## OpenGL API <a name="opengl-api"></a>
+<div id='opengl-api'/>
+## OpenGL API
+
 This API is used to interact with graphics processing unit(GPU) and draw 3D and 2D graphics to screen. Some of its usage areas are:
 * Virtual Reality
 * Scientific Visulization
@@ -130,7 +139,8 @@ Some of its features are:
 
 Homepage: [OpenGL](https://www.opengl.org/)
 
-## Google Books API <a name="google-books-api"></a>
+<div id='google-books-api'/>
+## Google Books API
 
 This API is used to bring Google Books features to some website or application. Most of the things that can be done in Google Books website can be also done with this API. Such as:
 * Searching and browsing for books that match a certain query
@@ -143,7 +153,9 @@ This API is used to bring Google Books features to some website or application. 
 
 Homepage: [Google Books API](https://developers.google.com/books/)
 
-## Skyscanner Travel API <a name="skyscanner-travel-api"></a>
+<div id='skyscanner-travel-api'/>
+## Skyscanner Travel API
+
 This travel assistance API uses real-time or cached data options to check for cheapest flight routes. Its usage areas are:
 * Flights live prices
 * Flights cache prices: can browse for routes, dates and also respond in calendar format
@@ -158,7 +170,8 @@ Besides, some of the features of the API:
 
 Homepage: [Skyscanner Travel API] (https://skyscanner.github.io/slate/?_ga=1.104705984.172843296.1446781555#car-hire)
 
-## Microsoft Computer Vision API <a name="microsoft-computer-vision-api"></a>
+<div id='microsoft-computer-vision-api'/>
+## Microsoft Computer Vision API
 
 The cloud-based Computer Vision API provides developers with access to advanced algorithms for processing images and returning information. By uploading an image or specifying an image URL, Microsoft Computer Vision algorithms can analyze visual content in different ways based on inputs and user choices. With the Computer Vision API users can analyze images to:
 * Tag images based on content.
@@ -174,7 +187,8 @@ The cloud-based Computer Vision API provides developers with access to advanced 
 
 Prepared by Berk Erol
 
-## phBot Plugin API <a name="phbot-plugin-api"></a>
+<div id='phbot-plugin-api'/>
+## phBot Plugin API
 
 This API was developed by ProjectHax to allow people to develop plugins for their phBot software. phBot is an autonomous bot for Silkroad Online which is one of the most popular MMORPG games. Users now can develop all kinds of plugins in python by using this API. This API allows people to analyze/inject packets send/received. It also offers lots of phBot related in-game functions like getting character/environment data and activating/deactivating futures of phBot.
 
