@@ -1,4 +1,4 @@
-# Welcome to the bounswe2017group4 wiki!
+# CMPE352 Group 4 Wiki
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
