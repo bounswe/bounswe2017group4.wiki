@@ -1,6 +1,6 @@
-# Cmpe352 Group4 Meeting Note 1
+# CMPE352 Group 4 Meeting Note 1
 
-**Date:** 9.2.2017
+**Date:** 09/02/2017
 
 **Time:** 17.00
 
