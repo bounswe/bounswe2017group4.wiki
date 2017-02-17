@@ -1,3 +1,7 @@
+**Project**
+
+*[Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
+
 **APIs**
 
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
