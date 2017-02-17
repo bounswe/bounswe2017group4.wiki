@@ -1,5 +1,9 @@
 # CMPE352 Group 4 Wiki
 
+## Project
+
+* [Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
+
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
