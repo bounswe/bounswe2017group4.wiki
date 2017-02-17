@@ -10,7 +10,7 @@
 - [x] Ahmet Mert Yavuz
 - [x] Berk Erol
 - [x] Beyza Gül Gürbüz
-- [ ] Çağlar Hızlı
+- [x] Çağlar Hızlı
 - [ ] İsmail Levent Baş
 - [x] Mehmet Köse
 - [ ] Umut Barış Öztunç
