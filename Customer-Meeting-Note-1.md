@@ -31,7 +31,7 @@
 * Users will be able to see the comments that other users have written.
 * There will be a user interface which the customer can reach and edit templates.
 * Users will be able to see the recommended books similar to ones they’ve searched before.
-* Some websites which are similar to our project are recommended by the customer.
+* Some websites which are like our project are recommended by the customer.
 * A tool that match words with typos with correct words can be found. It can be an API or a Python library etc.
 * MongoDB is recommended to use as a database service.
 * ChatBot can have ‘did you mean ’ feature.
