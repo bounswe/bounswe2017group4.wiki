@@ -1,6 +1,7 @@
 **Project**
 
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
+* [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
 
 **APIs**
 
