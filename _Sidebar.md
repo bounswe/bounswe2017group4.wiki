@@ -3,10 +3,12 @@
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
 * [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
 
-**APIs**
+**Research**
 
 * [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
 * [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
+* [APIs] (https://github.com/bounswe/bounswe2017group4/wiki/APIs)
+* [Slack] (https://github.com/bounswe/bounswe2017group4/wiki/Slack-Research)
 
 **Group Members**
 
