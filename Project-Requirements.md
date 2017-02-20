@@ -19,7 +19,7 @@
                 1.1.3.1.11.	Rating
                 1.1.3.1.12.	ISBN / ISSN
         1.1.4.	User shall see the books sorted by:
-             1.1.4.1.		Classification Type
+             1.1.4.1.	Classification Type
              1.1.4.2.	Category that the user selected
         1.1.5.	User shall rate books.
         1.1.6.	User shall write comments about books.
