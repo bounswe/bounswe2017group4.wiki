@@ -14,6 +14,7 @@ APIs can be used in a wide range of applications from webpages to operating syst
 9. [Microsoft Computer Vision API](#microsoft-computer-vision-api)
 10. [phBot Plugin API](#phbot-plugin-api)
 11. [MongoDB API] (#mongodb-api)
+12. [PubNub API] (#pubnub-api)
 
 <div id='java-speech-api'/>
 ## Java Speech API
@@ -212,3 +213,12 @@ MongoDB features:
 * File storage - MongoDB can be used as file system which makes use of the above functions and acting in a distributed manner through sharding.
 
 Homepage: [MongoDB] (https://www.mongodb.com)
+
+<div id='pubnub-api'/>
+##PubNub API
+
+PubNub is a global Data Stream Network (DSN) and realtime infrastructure-as-a-service (IaaS) company based in San Francisco, California. The company makes products for software and hardware developers to build realtime web, mobile, and Internet of Things (IoT) applications.
+
+PubNub's primary product is a realtime publish/subscribe messaging API built on their global data stream network which is made up of a replicated network of at least 14 data centers located in North America, South America, Europe, and Asia. The network currently serves over 300 million devices and streams more than 750 billion messages per month.
+
+Homepage: [PubNub] (https://www.pubnub.com)
