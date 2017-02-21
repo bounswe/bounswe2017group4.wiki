@@ -7,9 +7,6 @@
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
-* [MongoDB] (https://github.com/bounswe/bounswe2017group4/wiki/MongoDB)
-* [PubNub] (https://github.com/bounswe/bounswe2017group4/wiki/PubNub)
-
 ## Group Members
 
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
