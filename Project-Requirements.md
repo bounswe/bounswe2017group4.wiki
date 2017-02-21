@@ -19,8 +19,8 @@
         1.1.4.	User shall see the books sorted by:
              1.1.4.1.	Classification Type
              1.1.4.2.	Category that the user selected
-        1.1.5.	User should be able to rate books.
-        1.1.6.	User should be able to write comments about books.
+        1.1.5.	User shall be able to rate books.
+        1.1.6.	User shall be able to write comments about books.
         1.1.7.	ChatBot should recommend books to user.
     1.2.	System Requirements
         1.2.1.	It shall have 2 databases:
@@ -28,6 +28,7 @@
              1.2.1.2.	User Information
         1.2.2.	It shall understand the conversation.
              1.2.2.1.	It shall search through the graph and find match to given conversation.
+             1.2.2.2.	It shall be able to backtrack through the conversation graph when necessary.
         1.2.3.	It shall use Google Books or some other book API.
         1.2.4.	It shall use Telegram API.	
 ### 2.	Non-Functional Requirements
