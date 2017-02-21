@@ -2,8 +2,6 @@
     1.1.	User Requirements
         1.1.1.	User shall communicate with ChatBot via Telegram.
         1.1.2.	User shall communicate with ChatBot in a natural language.
-            1.1.2.1.	It shall understand the user.
-            1.1.2.2.	It shall response the user.
         1.1.3.	User shall find books according to some information.
             1.1.3.1.	User shall filter the books according to:
                 1.1.3.1.1.	Price
@@ -21,8 +19,8 @@
         1.1.4.	User shall see the books sorted by:
              1.1.4.1.	Classification Type
              1.1.4.2.	Category that the user selected
-        1.1.5.	User shall rate books.
-        1.1.6.	User shall write comments about books.
+        1.1.5.	User should be able to rate books.
+        1.1.6.	User should be able to write comments about books.
         1.1.7.	ChatBot should recommend books to user.
     1.2.	System Requirements
         1.2.1.	It shall have 2 databases:
