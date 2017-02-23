@@ -17,7 +17,8 @@
 - [x] Tuna Kağan Yılmaz
 
 ## Objectives:
-* Create scenarios for mock ups
+* Create scenarios for mock ups 
+* Assign mock up designs to group members
 
 
 ## Outcomes:
