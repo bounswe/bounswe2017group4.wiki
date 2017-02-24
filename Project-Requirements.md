@@ -33,38 +33,38 @@
         1.2.4.	It shall use Telegram API.
     1.3         Conversation Graph(CG) Requirements
         1.3.1.  Graph		
-	     1.3.1.1.  CG shall have nodes	
-	            1.3.1.1.1.	User shall be able to add new nodes
-	            1.3.1.1.2.	CG shall start from START NODE					
-	            1.3.1.1.3.	User shall be able to add labels to nodes			
-                    1.3.1.1.4.	There has to be exactly one ACTIVE NODE at anytime 	
-	            1.3.1.1.5.	Nodes shall be able to connected to more than one node with edges
-              1.3.1.2.  CG shall have edges
-	            1.3.1.2.1.  Edges shall make connection between nodes			
-		    1.3.1.2.2.	Edges shall be unidirectional
-		    1.3.1.2.3.  Edges shall have two parts, named "in" and "out"				
-		    1.3.1.2.4.  "In" part shall represent the template it expects to match with the user input
-				1.3.1.2.4.1  Admin shall be able to define templates  
-				1.3.1.2.4.2  Templates shall be able to have variables
-		    1.3.1.2.5.	An edge shall be able to have more than one "in" part that represents the other possible ways of saying the same statement
-		    1.3.1.2.6.	"In" part shall be able to empty
-		    1.3.1.2.7.  "Out" part shall represent the respond to the user
-	      1.3.1.3.  CG shall be able to cyclic
-	1.3.2.  Usage
-	      1.3.2.1  Program shall be used by admin only
-	      1.3.2.2  Admin shall be able to add and edit nodes, edges, "in" and "out" parts
-	1.3.3.  Variable	
-	      1.3.3.1  Program shall be able to extract values from input
-	          1.3.3.1.1. Program shall create variables
-	              1.3.3.1.1.1.  Program shall create variables with different names
-		      1.3.3.1.1.2.  Variables shall save extracted values
-		  1.3.3.1.2.  Program shall be able to assign values to variables from input
-		      1.3.3.1.2.1.  Any "Out" part shall be able to use saved variables to respond
-	1.3.4.  API Call
-	      1.3.4.1.  Program shall be able to formulate API calls
-                  1.3.4.1.2.  Program shall be able to send variables to an API
-		  1.3.4.1.3.  Program shall be able to retrieve information from API
-		  1.3.4.1.4.  Program shall be able to use retrieved information to generate output
+            1.3.1.1.  CG shall have nodes	
+                1.3.1.1.1.	User shall be able to add new nodes
+                1.3.1.1.2.	CG shall start from START NODE					
+                1.3.1.1.3.	User shall be able to add labels to nodes			
+                1.3.1.1.4.	There has to be exactly one ACTIVE NODE at anytime 	
+                1.3.1.1.5.	Nodes shall be able to connected to more than one node with edges
+            1.3.1.2.  CG shall have edges
+                1.3.1.2.1.  Edges shall make connection between nodes			
+                1.3.1.2.2.	Edges shall be unidirectional
+                1.3.1.2.3.  Edges shall have two parts, named "in" and "out"				
+                1.3.1.2.4.  "In" part shall represent the template it expects to match with the user input
+                    1.3.1.2.4.1  Admin shall be able to define templates  
+                    1.3.1.2.4.2  Templates shall be able to have variables
+                1.3.1.2.5.	An edge shall be able to have more than one "in" part that represents the other possible ways of saying the same statement
+                1.3.1.2.6.	"In" part shall be able to empty
+                1.3.1.2.7.  "Out" part shall represent the respond to the user
+            1.3.1.3.  CG shall be able to cyclic
+        1.3.2.  Usage
+            1.3.2.1  Program shall be used by admin only
+            1.3.2.2  Admin shall be able to add and edit nodes, edges, "in" and "out" parts
+        1.3.3.  Variable	
+            1.3.3.1  Program shall be able to extract values from input
+                1.3.3.1.1. Program shall create variables
+                    1.3.3.1.1.1.  Program shall create variables with different names
+                    1.3.3.1.1.2.  Variables shall save extracted values
+                1.3.3.1.2.  Program shall be able to assign values to variables from input
+                    1.3.3.1.2.1.  Any "Out" part shall be able to use saved variables to respond
+        1.3.4.  API Call
+            1.3.4.1.  Program shall be able to formulate API calls
+                1.3.4.1.2.  Program shall be able to send variables to an API
+                1.3.4.1.3.  Program shall be able to retrieve information from API
+                1.3.4.1.4.  Program shall be able to use retrieved information to generate output
 			
 ### 2.	Non-Functional Requirements
     2.1.	It shall be efficient.
