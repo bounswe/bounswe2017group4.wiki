@@ -24,7 +24,7 @@
 ## Outcomes:
 * Create a slack group for communication
 * Assigned the following tasks:
- * Refine requirements and write non-functional requirements (Mehmet)
- * Telegram UI mock ups (Beyza and Tuna)
- * User comment and rating (Berk and Caglar)
- * Conversation graph edit pane (Mert and Umut)
+ * Refine requirements and write non-functional requirements (Mehmet)(Due: 28.02.2017)
+ * Telegram UI mock ups (Beyza and Tuna)(Due: 28.02.2017)
+ * User comment and rating (Berk and Caglar)(Due: 28.02.2017)
+ * Conversation graph edit pane (Mert and Umut)(Due: 28.02.2017)
