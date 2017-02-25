@@ -81,10 +81,10 @@
     2.4. Compatibility
     2.5. Efficiency
         2.5.1. Space efficiency
-            2.5.1.1. Backups older than 30 days shall be deleted.
+            2.5.1.1. Database backups older than 30 days shall be deleted.
     2.6. Extensibility
         2.6.1. The system shall be able to be extended by new conversation templates.
-    2.7. Recoverability
+    2.7. Data Recoverability 
         2.7.1. In the case of a failure, potential data loss shall be no more than most recent 15 minutes of transactions.
             2.7.1.1. A full backup shall be taken every 8 hours.
             2.7.1.2. A differential backup shall be taken every 45 minutes.
