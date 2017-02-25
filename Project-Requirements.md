@@ -67,4 +67,19 @@
                 1.3.4.1.4.  Program shall be able to use retrieved information to generate output
 			
 ### 2.	Non-Functional Requirements
-    2.1.	It shall be efficient.
+    2.1. Accessibility
+        2.1.1. The system should be able to do text-to-speech conversion
+        2.1.2. The system should be able to do speech-to-text conversion
+    2.2. Adaptability
+        2.2.1. The system shall adapt its recommendation behavior to the user.
+    2.3. Availability
+        2.3.1. System's uptime shall be over 0.9
+    2.4. Compatibility
+    2.5. Efficiency
+    2.6. Extensibility
+        2.6.1. The system shall be able to be extended by new conversation templates.
+    2.7. Responsiveness
+        2.7.1. System's response time shall be no longer than 10 seconds.
+    2.8. Ubiquity
+        2.8.1. The system should run on smart phones and smart watches.
+
