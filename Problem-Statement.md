@@ -1,4 +1,4 @@
-Element                | Descrioption
+Element                | Description
 -----------------------|-------------
 The problem of         | Users struggle to find books they will enjoy reading
 Affects                | Our customer (bookstore owner) and his customers
