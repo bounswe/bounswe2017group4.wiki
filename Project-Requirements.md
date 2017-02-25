@@ -31,7 +31,7 @@
              1.2.2.2.	It shall be able to backtrack through the conversation graph when necessary.
         1.2.3.	It shall use Google Books or some other book API.
         1.2.4.	It shall use Telegram API.
-    1.3         Conversation Graph(CG) Requirements
+    1.3.	Conversation Graph(CG) Requirements
         1.3.1.  Graph		
             1.3.1.1.  CG shall have nodes	
                 1.3.1.1.1.	User shall be able to add new nodes
@@ -94,4 +94,3 @@
         2.8.1. System's response time shall be no longer than 10 seconds.
     2.9. Ubiquity
         2.9.1. The system should run on smart phones and smart watches.
-
