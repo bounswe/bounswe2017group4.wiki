@@ -80,10 +80,16 @@
             2.3.2.3. A witness server shall be present.
     2.4. Compatibility
     2.5. Efficiency
+        2.5.1. Space efficiency
+            2.5.1.1. Backups older than 30 days shall be deleted.
     2.6. Extensibility
         2.6.1. The system shall be able to be extended by new conversation templates.
     2.7. Recoverability
         2.7.1. In the case of a failure, potential data loss shall be no more than most recent 15 minutes of transactions.
+            2.7.1.1. A full backup shall be taken every 8 hours.
+            2.7.1.2. A differential backup shall be taken every 45 minutes.
+            2.7.1.3. A transaction log backup shall be taken every 15 minutes.
+        2.7.2. Deleted data shall be recoverable for 30 days.
     2.8. Responsiveness
         2.8.1. System's response time shall be no longer than 10 seconds.
     2.9. Ubiquity
