@@ -78,8 +78,10 @@
     2.5. Efficiency
     2.6. Extensibility
         2.6.1. The system shall be able to be extended by new conversation templates.
-    2.7. Responsiveness
-        2.7.1. System's response time shall be no longer than 10 seconds.
-    2.8. Ubiquity
-        2.8.1. The system should run on smart phones and smart watches.
+    2.7. Recoverability
+        2.7.1. In the case of a failure, potential data loss shall be no more than most recent 15 minutes of transactions.
+    2.8. Responsiveness
+        2.8.1. System's response time shall be no longer than 10 seconds.
+    2.9. Ubiquity
+        2.9.1. The system should run on smart phones and smart watches.
 
