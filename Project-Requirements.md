@@ -73,7 +73,11 @@
     2.2. Adaptability
         2.2.1. The system shall adapt its recommendation behavior to the user.
     2.3. Availability
-        2.3.1. System's uptime shall be over 0.9
+        2.3.1. System's uptime shall be over 0.9.
+        2.3.2. Principal database shall have a mirror.
+            2.3.2.1. Mirroring mode shall be synchronous.
+            2.3.2.2. Automatic failover shall be enabled.
+            2.3.2.3. A witness database shall be present.
     2.4. Compatibility
     2.5. Efficiency
     2.6. Extensibility
