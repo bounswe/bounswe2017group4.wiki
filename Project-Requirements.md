@@ -2,20 +2,19 @@
     1.1.	User Requirements
         1.1.1.	ChatBot shall communicate with the user via Telegram.
         1.1.2.	ChatBot shall communicate with the user in a natural language.
-        1.1.3.	ChatBot shall find books according to some information.
-            1.1.3.1.	User shall be able to filter books:
-                1.1.3.1.1.	User shall select an interval about price.
-                1.1.3.1.2.	User shall select a specific author.
-                1.1.3.1.3.	User shall select a specific title.
-                1.1.3.1.4.	User shall select a specific genre.
-                1.1.3.1.5.	User shall select a specific subject.
-                1.1.3.1.6.	User shall select a specific keyword.
-                1.1.3.1.7.	User shall select a specific publisher.
-                1.1.3.1.8.	User shall select an interval about publishing date.
-                1.1.3.1.9.	User shall select an interval about total number of pages the book should have.
-                1.1.3.1.10.	User shall select a specific language.
-                1.1.3.1.11.	User shall select an interval about ratings.
-                1.1.3.1.12.	User shall select a specific book by entering the ISBN / ISSN of book.
+        1.1.3.	User shall filter books according to the following criterias:
+            1.1.3.1.	User shall select an interval about price.
+            1.1.3.1.	User shall select a specific author.
+            1.1.3.1.	User shall select a specific title.
+            1.1.3.1.	User shall select a specific genre.
+            1.1.3.1.	User shall select a specific subject.
+            1.1.3.1.	User shall select a specific keyword.
+            1.1.3.1.	User shall select a specific publisher.
+            1.1.3.1.	User shall select an interval about publishing date.
+            1.1.3.1.	User shall select an interval about total number of pages the book should have.
+            1.1.3.1.	User shall select a specific language.
+            1.1.3.1.	User shall select an interval about ratings.
+            1.1.3.1.	User shall select a specific book by entering the ISBN / ISSN of book.
         1.1.4.	ChatBot shall be able to display the books sorted by:
              1.1.4.1.	Classification Type
              1.1.4.2.	Category that the user selected
@@ -32,19 +31,19 @@
         1.2.3.	System shall use Google Books API to search books.
         1.2.4.	System shall use Telegram API to communicate with user.
     1.3.	Conversation Graph(CG) Requirements
-        1.3.1.  Graph		
-            1.3.1.1.  CG shall have nodes	
+        1.3.1.  Graph
+            1.3.1.1.  CG shall have nodes
                 1.3.1.1.1.	User shall be able to add new nodes
-                1.3.1.1.2.	CG shall start from START NODE					
-                1.3.1.1.3.	User shall be able to add labels to nodes			
-                1.3.1.1.4.	There has to be exactly one ACTIVE NODE at anytime 	
+                1.3.1.1.2.	CG shall start from START NODE
+                1.3.1.1.3.	User shall be able to add labels to nodes
+                1.3.1.1.4.	There has to be exactly one ACTIVE NODE at anytime
                 1.3.1.1.5.	Nodes shall be able to connected to more than one node with edges
             1.3.1.2.  CG shall have edges
-                1.3.1.2.1.  Edges shall make connection between nodes			
+                1.3.1.2.1.  Edges shall make connection between nodes
                 1.3.1.2.2.	Edges shall be unidirectional
-                1.3.1.2.3.  Edges shall have two parts, named "in" and "out"				
+                1.3.1.2.3.  Edges shall have two parts, named "in" and "out"
                 1.3.1.2.4.  "In" part shall represent the template it expects to match with the user input
-                    1.3.1.2.4.1  Admin shall be able to define templates  
+                    1.3.1.2.4.1  Admin shall be able to define templates
                     1.3.1.2.4.2  Templates shall be able to have variables
                 1.3.1.2.5.	An edge shall be able to have more than one "in" part that represents the other possible ways of saying the same statement
                 1.3.1.2.6.	"In" part shall be able to empty
@@ -53,7 +52,7 @@
         1.3.2.  Usage
             1.3.2.1  Program shall be used by admin only
             1.3.2.2  Admin shall be able to add and edit nodes, edges, "in" and "out" parts
-        1.3.3.  Variable	
+        1.3.3.  Variable
             1.3.3.1  Program shall be able to extract values from input
                 1.3.3.1.1. Program shall create variables
                     1.3.3.1.1.1.  Program shall create variables with different names
@@ -65,7 +64,7 @@
                 1.3.4.1.2.  Program shall be able to send variables to an API
                 1.3.4.1.3.  Program shall be able to retrieve information from API
                 1.3.4.1.4.  Program shall be able to use retrieved information to generate output
-			
+
 ### 2.	Non-Functional Requirements
     2.1. Accessibility
         2.1.1. The system should be able to do text-to-speech conversion
@@ -84,7 +83,7 @@
             2.5.1.1. Database backups older than 30 days shall be deleted.
     2.6. Extensibility
         2.6.1. The system shall be able to be extended by new conversation templates.
-    2.7. Data Recoverability 
+    2.7. Data Recoverability
         2.7.1. In the case of a failure, potential data loss shall be no more than most recent 15 minutes of transactions.
             2.7.1.1. A full backup shall be taken every 8 hours.
             2.7.1.2. A differential backup shall be taken every 45 minutes.
