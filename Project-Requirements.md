@@ -23,8 +23,8 @@
         1.1.7.	ChatBot should recommend books to user.
     1.2.	System Requirements
         1.2.1.	System shall have 2 databases:
-             1.2.1.1.	Conversation Graph
-             1.2.1.2.	User Information
+             1.2.1.1.	Conversation Graph DB shall keep data of templates which are responses to user's input.
+             1.2.1.2.	User Information DB shall keep data of user's search history.
         1.2.2.	Understanding the conversation:
              1.2.2.1.	System shall search through the graph and find match to given conversation.
              1.2.2.2.	System shall be able to backtrack through the conversation graph when necessary.
