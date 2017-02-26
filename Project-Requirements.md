@@ -3,19 +3,19 @@
         1.1.1.	ChatBot shall communicate with the user via Telegram.
         1.1.2.	ChatBot shall communicate with the user in a natural language.
         1.1.3.	ChatBot shall find books according to some information.
-            1.1.3.1.	ChatBot shall be able to filter books according to the following attributes:
-                1.1.3.1.1.	Price
-                1.1.3.1.2.	Author
-                1.1.3.1.3.	Title
-                1.1.3.1.4.	Genre
-                1.1.3.1.5.	Subject
-                1.1.3.1.6.	Keyword
-                1.1.3.1.7.	Publisher
-                1.1.3.1.8.	Year
-                1.1.3.1.9.	Total Pages
-                1.1.3.1.10.	Language
-                1.1.3.1.11.	Rating
-                1.1.3.1.12.	ISBN / ISSN
+            1.1.3.1.	User shall be able to filter books:
+                1.1.3.1.1.	User shall select an interval about price.
+                1.1.3.1.2.	User shall select a specific author.
+                1.1.3.1.3.	User shall select a specific title.
+                1.1.3.1.4.	User shall select a specific genre.
+                1.1.3.1.5.	User shall select a specific subject.
+                1.1.3.1.6.	User shall select a specific keyword.
+                1.1.3.1.7.	User shall select a specific publisher.
+                1.1.3.1.8.	User shall select an interval about publishing date.
+                1.1.3.1.9.	User shall select an interval about total number of pages the book should have.
+                1.1.3.1.10.	User shall select a specific language.
+                1.1.3.1.11.	User shall select an interval about ratings.
+                1.1.3.1.12.	User shall select a specific book by entering the ISBN / ISSN of book.
         1.1.4.	ChatBot shall be able to display the books sorted by:
              1.1.4.1.	Classification Type
              1.1.4.2.	Category that the user selected
@@ -23,14 +23,14 @@
         1.1.6. 	ChatBot shall enable the user write comments on books.
         1.1.7.	ChatBot should recommend books to user.
     1.2.	System Requirements
-        1.2.1.	It shall have 2 databases:
+        1.2.1.	System shall have 2 databases:
              1.2.1.1.	Conversation Graph
              1.2.1.2.	User Information
-        1.2.2.	It shall understand the conversation.
-             1.2.2.1.	It shall search through the graph and find match to given conversation.
-             1.2.2.2.	It shall be able to backtrack through the conversation graph when necessary.
-        1.2.3.	It shall use Google Books or some other book API.
-        1.2.4.	It shall use Telegram API.
+        1.2.2.	Understanding the conversation.
+             1.2.2.1.	System shall search through the graph and find match to given conversation.
+             1.2.2.2.	System shall be able to backtrack through the conversation graph when necessary.
+        1.2.3.	System shall use Google Books API to search books.
+        1.2.4.	System shall use Telegram API to communicate with user.
     1.3.	Conversation Graph(CG) Requirements
         1.3.1.  Graph		
             1.3.1.1.  CG shall have nodes	
