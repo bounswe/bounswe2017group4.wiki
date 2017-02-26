@@ -4,6 +4,11 @@
 * [Problem Statement] (https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
 * [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
 
+**Mockups**
+
+* [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
+* [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
+
 **Research**
 
 * [APIs] (https://github.com/bounswe/bounswe2017group4/wiki/APIs)
@@ -26,8 +31,3 @@
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-2)
 * [Customer Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Customer-Meeting-Note-1)
 * [Meeting Note 3](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-3)
-
-**Mockups**
-
-* [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
-* [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
