@@ -1,15 +1,15 @@
 # CMPE352 Group 4 Wiki
 
-## Mockups
-
-* [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
-* [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
-
 ## Project
 
 * [Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
 * [Problem Statement] (https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
 * [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
+
+## Mockups
+
+* [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
+* [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
 
 ## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 
