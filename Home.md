@@ -11,7 +11,10 @@
 * [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
 * [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
 
-## [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
+## Research
+
+* [APIs] (https://github.com/bounswe/bounswe2017group4/wiki/APIs)
+* [Slack] (https://github.com/bounswe/bounswe2017group4/wiki/Slack-Research)
 
 ## Group Members
 
