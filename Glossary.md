@@ -5,13 +5,13 @@
 **edge:**  
 **generic user:**  
 **node:**  
-  **start node:**  
-  **finish node:**  
+**start node:**  
+**finish node:**  
 **respond:**  
 **store:**  
 **template:**  
 **unidirectional:**  
 **variable:**  
-  **saved variable:**  
+**saved variable:**  
 _(Definitions will be added soon)_  
 
