@@ -1,57 +1,64 @@
 ### 1. Functional Requirements
-    1.1.	User Requirements
-		1.1.1.  Generic User 
-			1.1.1.1	User shall filter books according to the following criteria:
-				1.1.1.1.1.	User shall select an interval about price.
-				1.1.1.1.2.	User shall select a specific author.
-				1.1.1.1.3.	User shall select a specific title.
-				1.1.1.1.4.	User shall select a specific genre.
-				1.1.1.1.5.	User shall select a specific subject.
-				1.1.1.1.6.	User shall select a specific keyword.
-				1.1.1.1.7.	User shall select a specific publisher.
-				1.1.1.1.8.	User shall select an interval about publishing date.
-				1.1.1.1.9.	User shall select an interval about total number of pages the book should have.
-				1.1.1.1.10.	User shall select a specific language.
-				1.1.1.1.11.	User shall select an interval about ratings.
-				1.1.1.1.12.	User shall select a specific book by entering the ISBN / ISSN of the book.
-			1.1.1.2.	User shall view books which are sorted by:
-				 1.1.1.2.1.	Classification Type
-				 1.1.1.2.2.	Category that the user selected
-			1.1.1.3.	User shall be able to rate books.
-			1.1.1.4. 	User shall be able to write comments on books.
-			1.1.1.5.	User should be able to get recommendations about books from ChatBot.
-		1.1.2.  Admin User
-			1.1.2.1.  Conversation Graph Editor Panel(CGEP)
-				1.1.2.1.1.  Admin shall add new nodes to graph.
-					1.1.2.1.1.1.  Admin shall be able to set START node.
-					1.1.2.1.1.2.  Admin shall be able to add labels to nodes.
-					1.1.2.1.1.3.  Admin shall be able to set FINISH nodes.
-				1.1.2.1.2.  Admin shall add edges between nodes.
-					1.1.2.1.2.1.  Admin shall edit "in" and "out" parts of the edge.
-						1.1.2.1.2.1.1.  Admin shall be able to set the template it expects from user input for "in" part.
-							1.1.2.1.2.1.1.1.  Admin shall be able to add variables to templates.
-							1.1.2.1.2.1.1.2.  Admin shall be able to add more than one "in" part to represent the other possible ways of saying a statement.
-							1.1.2.1.2.1.1.3.  Admin shall be able to use empty template for "in" part.	
-						1.1.2.1.2.1.2.  Admin shall be able to set "out" to set the respond of the chatbot.
-						1.1.2.1.2.1.3.  Admin shall be able to connect a node to more than one node with edges. 
-						1.1.2.1.2.1.4.  Admin shall be able to use variables in "in" part to fetch values from input.
-						1.1.2.1.2.1.5.  Admin shall be able to use stored variables in "out" part for respond. 
-    1.2.	System Requirements
-        1.2.1.	ChatBot shall communicate with the user via Telegram.
-        1.2.2.	ChatBot shall communicate with the user in a natural language.
-        1.2.3.	System shall have 2 databases:
-            1.2.3.1.	Conversation Graph DB shall keep data of templates which are responses to user's input.
-            1.2.3.2.	User Information DB shall keep data of user's search history.
-        1.2.4.	Understanding the conversation
-             1.2.4.1.	System shall search through the graph and find match to given conversation.
-             1.2.4.2.	System shall be able to backtrack through the conversation graph when necessary.
-        1.2.5.	System shall use Google Books API to search books.
-        1.2.6.	System shall use Telegram API to communicate with user.
-		1.2.7.  Conversation Graph(CG) Edit Panel Requirements
-			1.2.7.1.  System shall store variables that are created in "in" part of the edge and enable to use variables in "out" part later.
-			1.2.7.2.  System shall be able to send variables to an API.
-			1.2.7.3.  System shall be able to retrieve information from API.
-			1.2.7.4.  System shall be able to use retrieved information to generate output.	    
+    1.1. User Requirements
+        1.1.1. Generic User
+            1.1.1.1	User shall filter books according to the following criteria
+                1.1.1.1.1. User shall select an interval about price.
+                1.1.1.1.2. User shall select a specific author.
+                1.1.1.1.3. User shall select a specific title.
+                1.1.1.1.4. User shall select a specific genre.
+                1.1.1.1.5. User shall select a specific subject.
+                1.1.1.1.6. User shall select a specific keyword.
+                1.1.1.1.7. User shall select a specific publisher.
+                1.1.1.1.8. User shall select an interval about publishing date.
+                1.1.1.1.9. User shall select an interval about total number of pages the book should have.
+                1.1.1.1.10. User shall select a specific language.
+                1.1.1.1.11.	User shall select an interval about ratings.
+                1.1.1.1.12.	User shall select a specific book by entering the ISBN / ISSN of the book.
+            1.1.1.2. User shall view books which are sorted by
+                1.1.1.2.1. Classification Type
+                1.1.1.2.2. Category that the user selected
+            1.1.1.3. User shall be able to rate books.
+            1.1.1.4. User shall be able to write comments on books.
+            1.1.1.5. User shall be able to get recommendations about books from ChatBot.
+        1.1.2. Admin User
+            1.1.2.1. Admin shall be able to use Conversation Graph Editor Panel (CGEP)
+                1.1.2.1.1. Admin shall add new nodes to graph.
+                    1.1.2.1.1.1. Admin shall be able to set START node.
+                    1.1.2.1.1.2. Admin shall be able to add labels to nodes.
+                    1.1.2.1.1.3. Admin shall be able to set FINISH nodes.
+                1.1.2.1.2. Admin shall add edges between nodes.
+                    1.1.2.1.2.1. Admin shall edit "in" and "out" parts of the edge.
+                        1.1.2.1.2.1.1. Admin shall be able to set the template it expects from user input for "in" part.
+                            1.1.2.1.2.1.1.1. Admin shall be able to add variables to templates.
+                            1.1.2.1.2.1.1.2. Admin shall be able to add more than one "in" part to represent the other possible ways of saying a statement.
+                            1.1.2.1.2.1.1.3. Admin shall be able to use empty template for "in" part.
+                        1.1.2.1.2.1.2. Admin shall be able to set "out" to set the respond of the chatbot.
+                        1.1.2.1.2.1.3. Admin shall be able to connect a node to more than one node with edges.
+                        1.1.2.1.2.1.4. Admin shall be able to use variables in "in" part to fetch values from input.
+                        1.1.2.1.2.1.5. Admin shall be able to use stored variables in "out" part for respond.
+            1.1.2.2. Admin shall have a specific password to enter the system.
+            1.1.2.3. Admin shall be able to add, change or delete filters.
+            1.1.2.4. Admin shall be able to view each generic user's profile.
+            1.1.2.5. Admin shall be able to view each generic user's comment and rating for each book.
+            1.1.2.6. Admin shall be able to edit or remove inappropiate comments.
+            1.1.2.7. Admin shall be able to block users who continuously do inappropiate comments.
+            1.1.2.8. Admin shall be able to shut down the system if the system is under attack.
+    1.2. System Requirements
+        1.2.1. ChatBot shall communicate with the user via Telegram.
+        1.2.2. ChatBot shall communicate with the user in a natural language.
+        1.2.3. System shall have 2 databases:
+            1.2.3.1. Conversation Graph DB shall keep data of templates which are responses to user's input.
+            1.2.3.2. User Information DB shall keep data of user's search history.
+        1.2.4. Understanding the conversation
+            1.2.4.1. System shall search through the graph and find match to given conversation.
+            1.2.4.2. System shall be able to backtrack through the conversation graph when necessary.
+        1.2.5. System shall use Google Books API to search books.
+        1.2.6. System shall use Telegram API to communicate with user.
+        1.2.7. Requirements of Conversation Graph Editor Panel (CGEP)
+            1.2.7.1. System shall store variables that are created in "in" part of the edge and enable to use variables in "out" part later.
+            1.2.7.2. System shall be able to send variables to an API.
+            1.2.7.3. System shall be able to retrieve information from API.
+            1.2.7.4. System shall be able to use retrieved information to generate output.
 
 ### 2.	Non-Functional Requirements
     2.1. Accessibility
@@ -66,7 +73,7 @@
             2.3.2.2. Automatic failover shall be enabled.
             2.3.2.3. A witness server shall be present.
     2.4. Compatibility
-        2.4.1 System shall be compatible with Microsoft versions, Linux and MacOS.
+        2.4.1 System shall be compatible with Windows, Linux and MacOS.
     2.5. Efficiency
         2.5.1. Space efficiency
             2.5.1.1. Database backups older than 30 days shall be deleted.
@@ -81,10 +88,10 @@
     2.8. Responsiveness
         2.8.1. System's response time shall be no longer than 10 seconds.
     2.9. Ubiquity
-        2.9.1. The system should run on Web, desktop apps, smart phones and smart watches.
+        2.9.1. The system should run on Web, PCs, smart phones and smart watches.
     2.10. Conversation Graph Editor Panel
-	2.10.1. Graphs that are created in CGEP shall be cyclic.
-	2.10.2. Edges in graph shall be unidirectional.
+        2.10.1. Graphs that are created in CGEP shall be cyclic.
+        2.10.2. Edges in graph shall be unidirectional.
     2.11 Security
         2.11.1 User's account shall be protected with an encryption code.
         2.11.2 User shall have a password to login.
@@ -92,4 +99,3 @@
             2.11.2.2 User's password shall have at least 1 capital letter and 1 numeric character.
     2.12 Privacy
         2.12.1 The system shall ask for user's permission on sharing her own private data via a privacy policy agreement.
-			
