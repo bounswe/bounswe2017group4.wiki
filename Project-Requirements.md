@@ -66,6 +66,7 @@
             2.3.2.2. Automatic failover shall be enabled.
             2.3.2.3. A witness server shall be present.
     2.4. Compatibility
+        2.4.1 System shall be compatible with Microsoft versions, Linux and MacOS.
     2.5. Efficiency
         2.5.1. Space efficiency
             2.5.1.1. Database backups older than 30 days shall be deleted.
@@ -80,7 +81,7 @@
     2.8. Responsiveness
         2.8.1. System's response time shall be no longer than 10 seconds.
     2.9. Ubiquity
-        2.9.1. The system should run on smart phones and smart watches.
+        2.9.1. The system should run on Web, desktop apps, smart phones and smart watches.
     2.10. Conversation Graph Editor Panel
 	2.10.1. Graphs that are created in CGEP shall be cyclic.
 	2.10.2. Edges in graph shall be unidirectional.
