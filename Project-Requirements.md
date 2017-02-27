@@ -81,8 +81,12 @@
         2.8.1. System's response time shall be no longer than 10 seconds.
     2.9. Ubiquity
         2.9.1. The system should run on smart phones and smart watches.
-	2.10. Conversation Graph Editor Panel
-		2.10.1. Graphs that are created in CGEP shall be cyclic.
-		2.10.2. Edges in graph shall be unidirectional.
-		
+    2.10. Conversation Graph Editor Panel
+	2.10.1. Graphs that are created in CGEP shall be cyclic.
+	2.10.2. Edges in graph shall be unidirectional.
+    2.11 Security
+        2.11.1 User's account shall be protected with an encryption code.
+        2.11.2 User shall have a password to login.
+            2.11.2.1 User's password shall be at least 8 characters long.
+            2.11.2.2 User's password shall have at least 1 capital letter and 1 numeric character.		
 			
