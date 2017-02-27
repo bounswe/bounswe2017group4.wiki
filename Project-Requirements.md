@@ -90,5 +90,5 @@
             2.11.2.1 User's password shall be at least 8 characters long.
             2.11.2.2 User's password shall have at least 1 capital letter and 1 numeric character.
     2.12 Privacy
-	2.12.1 The system shall ask for user's permission on sharing her own private data via a privacy policy agreement.
+        2.12.1 The system shall ask for user's permission on sharing her own private data via a privacy policy agreement.
 			
