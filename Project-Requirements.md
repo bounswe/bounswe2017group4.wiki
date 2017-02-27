@@ -1,19 +1,19 @@
 ### 1. Functional Requirements
     1.1. User Requirements
         1.1.1. Generic User
-            1.1.1.1	User shall filter books according to the following criteria
-                1.1.1.1.1. User shall select an interval about price.
-                1.1.1.1.2. User shall select a specific author.
-                1.1.1.1.3. User shall select a specific title.
-                1.1.1.1.4. User shall select a specific genre.
-                1.1.1.1.5. User shall select a specific subject.
-                1.1.1.1.6. User shall select a specific keyword.
-                1.1.1.1.7. User shall select a specific publisher.
-                1.1.1.1.8. User shall select an interval about publishing date.
-                1.1.1.1.9. User shall select an interval about total number of pages the book should have.
-                1.1.1.1.10. User shall select a specific language.
-                1.1.1.1.11.	User shall select an interval about ratings.
-                1.1.1.1.12.	User shall select a specific book by entering the ISBN / ISSN of the book.
+            1.1.1.1	User shall be able to filter books according to the following criteria
+                1.1.1.1.1. User shall be able to select an interval about price.
+                1.1.1.1.2. User shall be able to select a specific author.
+                1.1.1.1.3. User shall be able to select a specific title.
+                1.1.1.1.4. User shall be able to select a specific genre.
+                1.1.1.1.5. User shall be able to select a specific subject.
+                1.1.1.1.6. User shall be able to select a specific keyword.
+                1.1.1.1.7. User shall be able to select a specific publisher.
+                1.1.1.1.8. User shall be able to select an interval about publishing date.
+                1.1.1.1.9. User shall be able to select an interval about total number of pages the book should have.
+                1.1.1.1.10. User shall be able to select a specific language.
+                1.1.1.1.11. User shall be able to select an interval about ratings.
+                1.1.1.1.12. User shall be able to select a specific book by entering the ISBN / ISSN of the book.
             1.1.1.2. User shall view books which are sorted by
                 1.1.1.2.1. Classification Type
                 1.1.1.2.2. Category that the user selected
