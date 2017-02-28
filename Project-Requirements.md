@@ -73,7 +73,7 @@
             2.3.2.2. Automatic failover shall be enabled.
             2.3.2.3. A witness server shall be present.
     2.4. Compatibility
-        2.4.1 System shall be compatible with Windows, Linux and MacOS.
+        2.4.1 System shall be compatible with Windows, Linux, MacOS, Android and iOS.
     2.5. Efficiency
         2.5.1. Space efficiency
             2.5.1.1. Database backups older than 30 days shall be deleted.
@@ -97,5 +97,5 @@
         2.11.2. User shall have a password to login.
             2.11.2.1. User's password shall be at least 8 characters long.
             2.11.2.2. User's password shall have at least 1 capital letter and 1 numeric character.
-    2.12 Privacy
+    2.12. Privacy
         2.12.1. The system shall ask for user's permission on sharing her own private data via a privacy policy agreement.
