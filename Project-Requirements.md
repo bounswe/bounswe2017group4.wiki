@@ -99,8 +99,8 @@
             2.11.2.1. User's password shall be at least 8 characters long.
             2.11.2.2. User's password shall contain at least three of the following
                 2.11.2.2.1. Uppercase letter
-                2.11.2.2.1. Lowercase letter
-                2.11.2.2.1. Number
-                2.11.2.2.1. Non-alphanumeric character
+                2.11.2.2.2. Lowercase letter
+                2.11.2.2.3. Number
+                2.11.2.2.4. Non-alphanumeric character
     2.12. Privacy
         2.12.1. The system shall ask for user's permission on sharing her own private data via a privacy policy agreement.
