@@ -10,7 +10,7 @@
 **Mockups**
 
 * [Conversation Graph Editor](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Conversation-Graph-Editor)
-* [Comments and ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
+* [User Comments and Ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-Comments-and-ratings)
 * [Telegram User Interface](https://github.com/bounswe/bounswe2017group4/wiki/Telegram-User-Interface)
 
 **Research**
