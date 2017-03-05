@@ -4,7 +4,7 @@
 
 ## 1.2. Interaction
 
-### 1.2.1. See rating of a book
+### 1.2.1. See ratings of books
 **Actor(s):** General user
 
 **Goal:** See rating of the searched book to give an idea about the book.
@@ -36,7 +36,7 @@
 **Postcondition(s):**
 * Chatbot shows the comments of the book(s).
 
-### 1.2.3. Report comment/user
+### 1.2.3. Report comment(s)/user(s)
 **Actor(s):** General user
 
 **Goal:** If any inappropriate comment(s) is left, report the comment and user to the admin.
