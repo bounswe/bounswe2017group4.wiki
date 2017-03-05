@@ -1,5 +1,5 @@
 **action field:**  
-**admin:**  
+**admin/administrator:**  
 **chatbot/bot:**                            
 **cyclic:**  
 **edge:**  
