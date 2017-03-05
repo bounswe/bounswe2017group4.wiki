@@ -104,8 +104,8 @@
         2.11.1. User's account shall be protected with an encryption code.
             2.11.1.1. Passwords shall be stored as MD5 hashes.
         2.11.2. User shall have a password to login.
-            2.11.2.1. User's password shall be at least 8 characters long.
-            2.11.2.2. User's password shall contain at least three of the following
+            2.11.2.1. User's password shall be at least 9 characters long.
+            2.11.2.2. User's password shall contain at least three of the following characters at least three times
                 2.11.2.2.1. Uppercase letter
                 2.11.2.2.2. Lowercase letter
                 2.11.2.2.3. Number
