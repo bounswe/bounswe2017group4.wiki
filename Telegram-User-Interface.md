@@ -14,7 +14,7 @@ Chatbot tries to find a book for the user and in order to do that it asks some q
 
 ## Recommendation
 
-As the conversation goes on, ChatBot picks a prominent book that fits the user's interests in terms of annotations. It gives random examples from section names: one from the beginning, one from middle, and one towards the end. 
+As the conversation goes on, ChatBot picks a prominent book that fits the user's interests in terms of annotations. It gives random examples from section names: one from the beginning, one around the middle, and one towards the end. 
 
 If the user asks for more information, it collects data from the dbpedia page of the book -if there is any-, and user ratings from some popular sites.
 
