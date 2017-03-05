@@ -57,6 +57,65 @@
 
 ## 2.1. Account Action
 
+### 2.1.1. Login
+
+**Actor(s):** Admin
+
+**Goal:** Log in to the system to be authorized as administrator.
+
+**Precondition(s):**
+* User has a valid username-password pair.
+
+**Steps:**
+* User shall enter username.
+* User shall enter password.
+* User shall click the login button.
+
+**Postcondition(s):**
+* User will be logged in with admin rights.
+
+### 2.1.2. Reset Password
+
+**Actor(s):** Admin
+
+**Goal:** Set a new password for the admin.
+
+**Precondition(s):**
+* User has a valid e-mail address that belongs to an admin user. 
+
+**Steps:**
+* User shall enter e-mail address.
+* User shall click the reset password button.
+* The system shall check if the input e-mail address exists as an admin e-mail address.
+	* If it does, an e-mail containing a link to reset the password shall be sent to the entered e-mail address.
+	* If not, an error message shall be displayed.
+
+**Postcondition(s):**
+* Admin user has a new password.
+
+
+### 2.1.3. Sign up
+**Actor(s):** Admin
+
+**Goal:** Sign up a new admin to the system.
+
+**Precondition(s):**
+* User has a valid e-mail address.
+
+**Steps:**
+* User shall select a username.
+* User shall select a password.
+* User shall re-enter the selected password.
+	* If the two passwords do not match, the system shall display an error message.
+* User shall enter an e-mail address.
+	* If the entered string does not comply with the e-mail format, the system shall display an error message.
+* User shall click the sign up button.
+* An e-mail containing the account activation link shall be sent to the given e-mail address.
+
+**Postcondition(s):**
+* User has an admin account.
+
+
 ## 2.2. Conversation Graph
 
 ### 2.2.1. Adding New Node
