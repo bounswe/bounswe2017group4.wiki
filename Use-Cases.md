@@ -32,3 +32,52 @@
 **Postcondition(s):**
 * System creates the edge with the properties defined by admin.
 * System places the edge between the nodes specified in the conversation graph.
+
+### 3. See rating of a book
+**Actor(s):** General user
+
+**Goal:** See rating of the searched book to give an idea about the book.
+
+**Precondition(s):**
+* General user is logged in to the Telegram.
+* General user starts a conversation with Chatbot.
+
+**Steps:**
+* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria(s).
+* General user shall ask chatbot to show the rating of the chosen book(s).
+
+**Postcondition(s):**
+* Chatbot shows the rating of the book(s).
+
+### 4. See comments about a book
+**Actor(s):** General user
+
+**Goal:** See comments of the searched book to give an idea about the book.
+
+**Precondition(s):**
+* General user is logged in to the Telegram.
+* General user starts a conversation with Chatbot.
+
+**Steps:**
+* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria(s).
+* General user shall ask chatbot to show the comments about the chosen book(s).
+
+**Postcondition(s):**
+* Chatbot shows the comments of the book(s).
+
+### 5. Report comment/user
+**Actor(s):** General user
+
+**Goal:** If any inappropriate comment(s) is left, report the comment and user to the admin.
+
+**Precondition(s):**
+* General user is logged in to the Telegram.
+* General user starts a conversation with Chatbot.
+* General user opens the Comment/Rating Interface.
+
+**Steps:**
+* General user shall be able to see comments of the other user's.
+* General user shall be able to report a comment if he/she thinks that comment is inappropriate and also the user who leaves the comment. 
+
+**Postcondition(s):**
+* Admin will get the report.
