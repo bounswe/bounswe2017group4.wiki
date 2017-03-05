@@ -1,48 +1,56 @@
 ### 1. Functional Requirements
     1.1. User Requirements
         1.1.1. Generic User
-            1.1.1.1. User shall be able to filter books according to the following criteria
-                1.1.1.1.1. User shall be able to select an interval about price.
-                1.1.1.1.2. User shall be able to select a specific author.
-                1.1.1.1.3. User shall be able to select a specific title.
-                1.1.1.1.4. User shall be able to select a specific genre.
-                1.1.1.1.5. User shall be able to select a specific subject.
-                1.1.1.1.6. User shall be able to select a specific keyword.
-                1.1.1.1.7. User shall be able to select a specific publisher.
-                1.1.1.1.8. User shall be able to select an interval about publishing date.
-                1.1.1.1.9. User shall be able to select an interval about total number of pages the book should have.
-                1.1.1.1.10. User shall be able to select a specific language.
-                1.1.1.1.11. User shall be able to select an interval about ratings.
-                1.1.1.1.12. User shall be able to select a specific book by entering the ISBN / ISSN of the book.
-            1.1.1.2. User shall view books which are sorted by
+            1.1.1.1. Generic user shall be able to filter books according to the following criteria
+                1.1.1.1.1. Generic user shall be able to select an interval about price.
+                1.1.1.1.2. Generic user shall be able to select a specific author.
+                1.1.1.1.3. Generic user shall be able to select a specific title.
+                1.1.1.1.4. Generic user shall be able to select a specific genre.
+                1.1.1.1.5. Generic user shall be able to select a specific subject.
+                1.1.1.1.6. Generic user shall be able to select a specific keyword.
+                1.1.1.1.7. Generic user shall be able to select a specific publisher.
+                1.1.1.1.8. Generic user shall be able to select an interval about publishing date.
+                1.1.1.1.9. Generic user shall be able to select an interval about total number of pages the book should have.
+                1.1.1.1.10. Generic user shall be able to select a specific language.
+                1.1.1.1.11. Generic user shall be able to select an interval about ratings.
+                1.1.1.1.12. Generic user shall be able to select a specific book by entering the ISBN / ISSN of the book.
+            1.1.1.2. Generic user shall view books which are sorted by
                 1.1.1.2.1. Classification Type
                 1.1.1.2.2. Category that the user selected
-            1.1.1.3. User shall be able to rate books.
-            1.1.1.4. User shall be able to write comments on books.
-            1.1.1.5. User shall be able to get recommendations about books from ChatBot.
+            1.1.1.3. Generic user shall be able to label books.
+            1.1.1.4. Generic user shall be able to rate books.
+            1.1.1.5. Generic user shall be able to view other users' ratings.
+            1.1.1.6. Generic user shall be able to write comments for books.
+            1.1.1.7. Generic user shall be able to view other users' comments.
+            1.1.1.8. Generic user shall be able to get recommendations about books from ChatBot.
+            1.1.1.9. Generic user shall be able to report comments and users.
+            1.1.1.10. Generic user shall be able to flag comments and users.
+            1.1.1.11. Generic user shall be able to block other users.
         1.1.2. Admin User
-            1.1.2.1. Admin shall be able to use Conversation Graph Editor Panel (CGEP)
-                1.1.2.1.1. Admin shall add new nodes to graph.
-                    1.1.2.1.1.1. Admin shall be able to set START node.
-                    1.1.2.1.1.2. Admin shall be able to add labels to nodes.
-                    1.1.2.1.1.3. Admin shall be able to set FINISH nodes.
-                1.1.2.1.2. Admin shall add edges between nodes.
-                    1.1.2.1.2.1. Admin shall edit "in" and "out" parts of the edge.
-                        1.1.2.1.2.1.1. Admin shall be able to set the template it expects from user input for "in" part.
-                            1.1.2.1.2.1.1.1. Admin shall be able to add variables to templates.
-                            1.1.2.1.2.1.1.2. Admin shall be able to add more than one "in" part to represent the other possible ways of saying a statement.
-                            1.1.2.1.2.1.1.3. Admin shall be able to use empty template for "in" part.
-                        1.1.2.1.2.1.2. Admin shall be able to set "out" to set the respond of the chatbot.
-                        1.1.2.1.2.1.3. Admin shall be able to connect a node to more than one node with edges.
-                        1.1.2.1.2.1.4. Admin shall be able to use variables in "in" part to fetch values from input.
-                        1.1.2.1.2.1.5. Admin shall be able to use stored variables in "out" part for respond.
-            1.1.2.2. Admin shall have a specific password to enter the system.
-            1.1.2.3. Admin shall be able to add, change or delete filters.
-            1.1.2.4. Admin shall be able to view each generic user's profile.
-            1.1.2.5. Admin shall be able to view each generic user's comment and rating for each book.
-            1.1.2.6. Admin shall be able to edit or remove inappropiate comments.
-            1.1.2.7. Admin shall be able to block users who continuously do inappropiate comments.
-            1.1.2.8. Admin shall be able to shut down the system if the system is under attack.
+            1.1.2.1. Admin user shall be able to use Conversation Graph Editor Panel (CGEP)
+                1.1.2.1.1. Admin user shall add new nodes to graph.
+                    1.1.2.1.1.1. Admin user shall be able to set START node.
+                    1.1.2.1.1.2. Admin user shall be able to add labels to nodes.
+                    1.1.2.1.1.3. Admin user shall be able to set FINISH nodes.
+                1.1.2.1.2. Admin user shall add edges between nodes.
+                    1.1.2.1.2.1. Admin user shall edit "in" and "out" parts of the edge.
+                        1.1.2.1.2.1.1. Admin user shall be able to set the template it expects from user input for "in" part.
+                            1.1.2.1.2.1.1.1. Admin user shall be able to add variables to templates.
+                            1.1.2.1.2.1.1.2. Admin user shall be able to add more than one "in" part to represent the other possible ways of saying a statement.
+                            1.1.2.1.2.1.1.3. Admin user shall be able to use empty template for "in" part.
+                        1.1.2.1.2.1.2. Admin user shall be able to set "out" to set the respond of the chatbot.
+                        1.1.2.1.2.1.3. Admin user shall be able to connect a node to more than one node with edges.
+                        1.1.2.1.2.1.4. Admin user shall be able to use variables in "in" part to fetch values from input.
+                        1.1.2.1.2.1.5. Admin user shall be able to use stored variables in "out" part for respond.
+            1.1.2.2. Admin user shall have a specific password to enter the system.
+            1.1.2.3. Admin user shall be able to add, change or delete filters.
+            1.1.2.4. Admin user shall be able to view each generic user's profile.
+            1.1.2.5. Admin user shall be able to view each generic user's comment and rating for each book.
+            1.1.2.6. Admin user shall be able to view reports of comments and users.
+            1.1.2.7. Admin user shall be able to flag comments and users.
+            1.1.2.8. Admin user shall be able to remove inappropiate comments.
+            1.1.2.9. Admin user shall be able to suspend generic users who continuously do inappropiate comments.
+            1.1.2.10. Admin user shall be able to shut down the system if the system is under attack.
     1.2. System Requirements
         1.2.1. ChatBot shall communicate with the user via Telegram.
         1.2.2. ChatBot shall communicate with the user in a natural language.
@@ -94,7 +102,7 @@
         2.10.2. Edges in graph shall be unidirectional.
     2.11. Security
         2.11.1. User's account shall be protected with an encryption code.
-            2.11.1.1. Passwords shall be stored as md5'ed
+            2.11.1.1. Passwords shall be stored as MD5 hashes.
         2.11.2. User shall have a password to login.
             2.11.2.1. User's password shall be at least 8 characters long.
             2.11.2.2. User's password shall contain at least three of the following
