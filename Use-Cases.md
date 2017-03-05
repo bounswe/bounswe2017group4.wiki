@@ -180,7 +180,7 @@
 
 **Actor(s):** Admin user
 
-**Goal:** Check if there are any irrelevant or inappropriate comments
+**Goal:** Check if there are any inappropriate or irrelevant comments
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -198,7 +198,7 @@
 
 **Actor(s):** Admin user
 
-**Goal:** If any inappropriate or irrelevant comment(s) or user(s) is left, be informed about them
+**Goal:** If any inappropriate or irrelevant comment(s) or general user(s) is left, be informed about them
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -207,17 +207,17 @@
 **Steps:**
 * Admin user shall select a specific book.
 * Admin user shall choose to view the comments of that specific book.
-* Admin user shall choose to view the reports of a specific comment or the reports of the general user.
+* Admin user shall choose to view the reports of a specific comment or a general user.
 
 **Postcondition(s):**
-* Admin user will view the reports.
+* System shows the reports.
 * Admin user shall take action for the reports if it is necessary.
 
 ### 2.3.4. Flag comments and general users
 
 **Actor(s):** Admin user
 
-**Goal:** Marking comments and general users to remind a later action or to emphasize an attribute of them
+**Goal:** Marking comment(s) and general user(s) to remind a later action or to emphasize an attribute of them
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -232,8 +232,49 @@
   * Inappropriate comment (Comment that contains inappropriate words)
   * New/inexperienced user
   * User with lots of useful contributions
-  * User with harmful contributions
+  * User with harmful contributions (User that writes inappropriate or irrelevant comments)
   * User to be deleted soon (Delete the user if the harmful action continues)
 
 **Postcondition(s):**
-* Admin user shall set the flag.
+* System sets the flags.
+
+### 2.3.5. Delete comments
+
+**Actor(s):** Admin user
+
+**Goal:** Delete comments if they are inappropriate or irrelevant
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the comments of that specific book.
+* Admin user shall decide which comments are to be deleted by
+	* Reading the comment
+	* Types of flags of that specific comment and the general user who wrote that comment
+
+**Postcondition(s):**
+* System deletes the comments.
+
+### 2.3.6. Suspend general users
+
+**Actor(s):** Admin user
+
+**Goal:** Suspend general users who continuously do inappropiate comments
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the comments of that specific book.
+* Admin user shall decide which users are to be suspended and how long will they be suspended by
+	* Reading their comments
+	* Types of flags that they and their comments have
+
+**Postcondition(s):**
+* System suspends the account of that specific general user for the specified period.
+* System shall prevent the user from logging in again with another acoount.
