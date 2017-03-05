@@ -1,12 +1,17 @@
 # Conversation Graph Editor Mockups
 ## Log In
 ![Log In](https://github.com/bounswe/bounswe2017group4/blob/master/CG%20Editor%20Log%20in.png)
-User enters his/her log information.
+User enters his/her login information. They can sign up if needed.
+
+## Sign Up
+![Sign Up](https://github.com/bounswe/bounswe2017group4/blob/master/CG%20Editor%20Sign%20Up.png)
+Signup data collection kept minimum.
 
 _(Since CGE can only be used by admins, user has to log in to the system with a username and a password)_
 ## Menu Opening
-![Menu Opening](http://i.imgur.com/MZnUPv7.png)
-User selects Load Project.
+![Menu Opening](https://github.com/bounswe/bounswe2017group4/blob/master/CG%20Editor%20Menu%20Opening.png)
+User can see last edited projects upon logging in and can start editing one of them right away. Alternatively, they can start a new project.
+
 
 _(When user successfully logs in to the system, he/she can look his/her projects, create new projects, log out and see About page of the program)_
 ## Select project
