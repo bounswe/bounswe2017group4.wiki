@@ -194,11 +194,11 @@
 * System shows the comments of the book.
 * Admin user shall take action for the comments if it is necessary.
 
-### 2.3.3. View reports of comments and users
+### 2.3.3. View reports of comments and general users
 
 **Actor(s):** Admin user
 
-**Goal:** If any inappropriate or irrelevant comment(s) is left, be informed about them
+**Goal:** If any inappropriate or irrelevant comment(s) or user(s) is left, be informed about them
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -212,3 +212,28 @@
 **Postcondition(s):**
 * Admin user will view the reports.
 * Admin user shall take action for the reports if it is necessary.
+
+### 2.3.4. Flag comments and general users
+
+**Actor(s):** Admin user
+
+**Goal:** Marking comments and general users to remind a later action or to emphasize an attribute of them
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the comments of that specific book.
+* Admin user shall choose to flag a specific comment or a general user.
+* Admin user shall choose a flag type
+  * Irrelevant comment
+  * Inappropriate comment (Comment that contains inappropriate words)
+  * New/inexperienced user
+  * User with lots of useful contributions
+  * User with harmful contributions
+  * User to be deleted soon (Delete the user if the harmful action continues)
+
+**Postcondition(s):**
+* Admin user shall set the flag.
