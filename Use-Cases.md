@@ -4,35 +4,35 @@
 
 ## 1.2. Interaction
 
-### 1.2.1. See ratings of books
+### 1.2.1. View other general users' ratings for a book
 
 **Actor(s):** General user
 
-**Goal:** See rating of the searched book to give an idea about the book.
+**Goal:** See ratings of the searched book to have an idea about the book.
 
 **Precondition(s):**
 * General user is logged in to the Telegram.
 * General user starts a conversation with Chatbot.
 
 **Steps:**
-* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria(s).
+* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria.
 * General user shall ask chatbot to show the rating of the chosen book(s).
 
 **Postcondition(s):**
-* Chatbot shows the rating of the book(s).
+* Chatbot shows the ratings of the book(s).
 
-### 1.2.2. See comments about a book
+### 1.2.2. View other general users' comments for a book
 
 **Actor(s):** General user
 
-**Goal:** See comments of the searched book to give an idea about the book.
+**Goal:** See comments of the searched book to have an idea about the book.
 
 **Precondition(s):**
 * General user is logged in to the Telegram.
 * General user starts a conversation with Chatbot.
 
 **Steps:**
-* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria(s).
+* General user shall ask Chatbot to show a specific book(s) or to filter books according to wanted criteria.
 * General user shall ask chatbot to show the comments about the chosen book(s).
 
 **Postcondition(s):**
@@ -42,7 +42,7 @@
 
 **Actor(s):** General user
 
-**Goal:** If any inappropriate comment(s) is left, report the comment and user to the admin.
+**Goal:** If any inappropriate or irrelevant comment(s) is left, report the comment and the user to the admin.
 
 **Precondition(s):**
 * General user is logged in to the Telegram.
@@ -51,7 +51,7 @@
 
 **Steps:**
 * General user shall be able to see comments of the other user's.
-* General user shall be able to report a comment if he/she thinks that comment is inappropriate and also the user who leaves the comment.
+* General user shall be able to report a comment if he/she thinks that comment is inappropriate or irrelevant and also the user who leaves the comment.
 
 **Postcondition(s):**
 * Admin will get the report.
@@ -158,3 +158,57 @@
 * System places the edge between the nodes specified in the conversation graph.
 
 ## 2.3. Interaction
+
+### 2.3.1. View all general users' ratings for a book
+
+**Actor(s):** Admin user
+
+**Goal:** View all ratings
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the ratings of that specific book.
+
+**Postcondition(s):**
+* System shows the ratings of the book.
+
+### 2.3.2. View all general users' comments for a book
+
+**Actor(s):** Admin user
+
+**Goal:** Check if there are any irrelevant or inappropriate comments
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the comments of that specific book.
+
+**Postcondition(s):**
+* System shows the comments of the book.
+* Admin user shall take action for the comments if it is necessary.
+
+### 2.3.3. View reports of comments and users
+
+**Actor(s):** Admin user
+
+**Goal:** If any inappropriate or irrelevant comment(s) is left, be informed about them
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the books.
+
+**Steps:**
+* Admin user shall select a specific book.
+* Admin user shall choose to view the comments of that specific book.
+* Admin user shall choose to view the reports of a specific comment or the reports of the general user.
+
+**Postcondition(s):**
+* Admin user will view the reports.
+* Admin user shall take action for the reports if it is necessary.
