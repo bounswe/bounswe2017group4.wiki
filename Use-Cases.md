@@ -5,6 +5,7 @@
 ## 1.2. Interaction
 
 ### 1.2.1. See ratings of books
+
 **Actor(s):** General user
 
 **Goal:** See rating of the searched book to give an idea about the book.
@@ -21,6 +22,7 @@
 * Chatbot shows the rating of the book(s).
 
 ### 1.2.2. See comments about a book
+
 **Actor(s):** General user
 
 **Goal:** See comments of the searched book to give an idea about the book.
@@ -37,6 +39,7 @@
 * Chatbot shows the comments of the book(s).
 
 ### 1.2.3. Report comment(s)/user(s)
+
 **Actor(s):** General user
 
 **Goal:** If any inappropriate comment(s) is left, report the comment and user to the admin.
@@ -48,7 +51,7 @@
 
 **Steps:**
 * General user shall be able to see comments of the other user's.
-* General user shall be able to report a comment if he/she thinks that comment is inappropriate and also the user who leaves the comment. 
+* General user shall be able to report a comment if he/she thinks that comment is inappropriate and also the user who leaves the comment.
 
 **Postcondition(s):**
 * Admin will get the report.
@@ -81,7 +84,7 @@
 **Goal:** Set a new password for the admin.
 
 **Precondition(s):**
-* User has a valid e-mail address that belongs to an admin user. 
+* User has a valid e-mail address that belongs to an admin user.
 
 **Steps:**
 * User shall enter e-mail address.
@@ -93,8 +96,8 @@
 **Postcondition(s):**
 * Admin user has a new password.
 
+### 2.1.3. Sign Up
 
-### 2.1.3. Sign up
 **Actor(s):** Admin
 
 **Goal:** Sign up a new admin to the system.
@@ -115,10 +118,10 @@
 **Postcondition(s):**
 * User has an admin account.
 
-
 ## 2.2. Conversation Graph
 
 ### 2.2.1. Adding New Node
+
 **Actor(s):** Admin
 
 **Goal:** Adding a new node to a conversation graph.
@@ -135,6 +138,7 @@
 * System creates the node with the properties defined by admin.
 
 ### 2.2.2. Adding New Edge
+
 **Actor(s):** Admin
 
 **Goal:** Adding a new edge to a conversation graph.
@@ -153,10 +157,4 @@
 * System creates the edge with the properties defined by admin.
 * System places the edge between the nodes specified in the conversation graph.
 
-
-
 ## 2.3. Interaction
-
-
-
-
