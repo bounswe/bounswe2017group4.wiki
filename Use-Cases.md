@@ -42,7 +42,7 @@
 
 **Actor(s):** General user
 
-**Goal:** If any inappropriate or irrelevant comment(s) is left, report the comment and the user to the admin.
+**Goal:** If any inappropriate or irrelevant comment(s) is left, report the comment and the user to the admin user.
 
 **Precondition(s):**
 * General user is logged in to the Telegram.
@@ -54,7 +54,7 @@
 * General user shall be able to report a comment if he/she thinks that comment is inappropriate or irrelevant and also the user who leaves the comment.
 
 **Postcondition(s):**
-* Admin will get the report.
+* System sends reports to admin users.
 
 # 2. Admin User
 
@@ -62,45 +62,45 @@
 
 ### 2.1.1. Login
 
-**Actor(s):** Admin
+**Actor(s):** Admin user
 
-**Goal:** Log in to the system to be authorized as administrator.
+**Goal:** Log in to the system with admin user rights.
 
 **Precondition(s):**
-* User has a valid username-password pair.
+* Admin user has a valid username-password pair.
 
 **Steps:**
-* User shall enter username.
-* User shall enter password.
-* User shall click the login button.
+* Admin user shall enter username.
+* Admin user shall enter password.
+* Admin user shall click the login button.
 
 **Postcondition(s):**
-* User will be logged in with admin rights.
+* System logs in the user with admin user rights.
 
 ### 2.1.2. Reset Password
 
-**Actor(s):** Admin
+**Actor(s):** Admin user
 
-**Goal:** Set a new password for the admin.
+**Goal:** Set a new password for the admin user.
 
 **Precondition(s):**
-* User has a valid e-mail address that belongs to an admin user.
+* Admin user has an appropriate e-mail address.
 
 **Steps:**
-* User shall enter e-mail address.
-* User shall click the reset password button.
-* The system shall check if the input e-mail address exists as an admin e-mail address.
+* Admin user shall enter e-mail address.
+* Admin user shall click the reset password button.
+* The system shall check if the input e-mail address exists as an admin user e-mail address.
 	* If it does, an e-mail containing a link to reset the password shall be sent to the entered e-mail address.
 	* If not, an error message shall be displayed.
 
 **Postcondition(s):**
-* Admin user has a new password.
+* System gives admin user a new password.
 
 ### 2.1.3. Sign Up
 
-**Actor(s):** Admin
+**Actor(s):** Admin user
 
-**Goal:** Sign up a new admin to the system.
+**Goal:** Sign up a new admin user to the system.
 
 **Precondition(s):**
 * User has a valid e-mail address.
@@ -108,6 +108,12 @@
 **Steps:**
 * User shall select a username.
 * User shall select a password.
+  * User's password shall be at least 9 characters long.
+  * User's password shall contain at least three of the following characters at least three times
+    * Uppercase letter
+    * Lowercase letter
+    * Number
+    * Non-alphanumeric character
 * User shall re-enter the selected password.
 	* If the two passwords do not match, the system shall display an error message.
 * User shall enter an e-mail address.
@@ -116,54 +122,78 @@
 * An e-mail containing the account activation link shall be sent to the given e-mail address.
 
 **Postcondition(s):**
-* User has an admin account.
+* System gives user an admin user account.
 
 ## 2.2. Conversation Graph
 
 ### 2.2.1. Adding New Node
 
-**Actor(s):** Admin
+**Actor(s):** Admin user
 
 **Goal:** Adding a new node to a conversation graph.
 
 **Precondition(s):**
-* Admin is logged in to the Conversation Graph Editor and viewing an existing project.
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
 
 **Steps:**
-* Admin may set the new node as start node.
-* Admin may set the new node as finish node.
-* Admin shall set a label for the new node.
+* Admin user may set the new node as start node.
+* Admin user may set the new node as finish node.
+* Admin user shall set a label for the new node.
 
 **Postcondition(s):**
-* System creates the node with the properties defined by admin.
+* System creates the node with the properties defined by admin user.
 
 ### 2.2.2. Adding New Edge
 
-**Actor(s):** Admin
+**Actor(s):** Admin user
 
 **Goal:** Adding a new edge to a conversation graph.
 
 **Precondition(s):**
-* Admin is logged in to the Conversation Graph Editor and viewing an existing project.
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
 
 **Steps:**
-* Admin shall select existing two nodes in order to set the edge between them.
- * Admin shall choose the node new edge will start from.
- * Admin shall choose the node new edge will point to.
-* Admin shall set one or more input messages which will trigger the edge when the conversation is on the node specified as FROM node for the edge.
-* Admin shall set an output message for the available input messages which will be texted when the edge is triggered.
+* Admin user shall select existing two nodes in order to set the edge between them.
+ * Admin user shall choose the node new edge will start from.
+ * Admin user shall choose the node new edge will point to.
+* Admin user shall set one or more input messages which will trigger the edge when the conversation is on the node specified as FROM node for the edge.
+* Admin user shall set an output message for the available input messages which will be texted when the edge is triggered.
 
 **Postcondition(s):**
-* System creates the edge with the properties defined by admin.
+* System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
 
 ## 2.3. Interaction
 
-### 2.3.1. View all general users' ratings for a book
+### 2.3.1. View all general users
 
 **Actor(s):** Admin user
 
-**Goal:** View all ratings
+**Goal:** View all general user profiles and their information.
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+* Admin user browses the general users.
+
+**Steps:**
+* Admin user shall select a specific general user.
+* Admin user shall select which information to view
+  * General profile information
+  * All books which are searched, viewed and read by that specific general user
+  * All ratings and comments of that specific general user
+  * All reports of that specific general user and its comments
+  * All flags of that specific general user and its comments
+  * All comments of that specific general user which are deleted
+  * All account suspensions of that specific general user
+
+**Postcondition(s):**
+* System shows that specific general user's profile and its information.
+
+### 2.3.2. View all general users' ratings for a book
+
+**Actor(s):** Admin user
+
+**Goal:** View all ratings.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -176,11 +206,11 @@
 **Postcondition(s):**
 * System shows the ratings of the book.
 
-### 2.3.2. View all general users' comments for a book
+### 2.3.3. View all general users' comments for a book
 
 **Actor(s):** Admin user
 
-**Goal:** Check if there are any inappropriate or irrelevant comments
+**Goal:** Check if there are any inappropriate or irrelevant comments.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -194,11 +224,11 @@
 * System shows the comments of the book.
 * Admin user shall take action for the comments if it is necessary.
 
-### 2.3.3. View reports of comments and general users
+### 2.3.4. View reports of comments and general users
 
 **Actor(s):** Admin user
 
-**Goal:** If any inappropriate or irrelevant comment(s) or general user(s) is left, be informed about them
+**Goal:** If any inappropriate or irrelevant comment(s) or general user(s) is left, be informed about them.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -213,11 +243,11 @@
 * System shows the reports.
 * Admin user shall take action for the reports if it is necessary.
 
-### 2.3.4. Flag comments and general users
+### 2.3.5. Flag comments and general users
 
 **Actor(s):** Admin user
 
-**Goal:** Marking comment(s) and general user(s) to remind a later action or to emphasize an attribute of them
+**Goal:** Marking comment(s) and general user(s) to remind a later action or to emphasize an attribute of them.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -231,18 +261,18 @@
   * Irrelevant comment
   * Inappropriate comment (Comment that contains inappropriate words)
   * New/inexperienced user
-  * User with lots of useful contributions
-  * User with harmful contributions (User that writes inappropriate or irrelevant comments)
-  * User to be deleted soon (Delete the user if the harmful action continues)
+  * General user with lots of useful contributions
+  * General user with harmful contributions (General user that writes inappropriate or irrelevant comments)
+  * General user to be deleted soon (Delete the user if the harmful action continues)
 
 **Postcondition(s):**
 * System sets the flags.
 
-### 2.3.5. Delete comments
+### 2.3.6. Delete comments
 
 **Actor(s):** Admin user
 
-**Goal:** Delete comments if they are inappropriate or irrelevant
+**Goal:** Delete comments if they are inappropriate or irrelevant.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -258,11 +288,11 @@
 **Postcondition(s):**
 * System deletes the comments.
 
-### 2.3.6. Suspend general users
+### 2.3.7. Suspend general users
 
 **Actor(s):** Admin user
 
-**Goal:** Suspend general users who continuously do inappropiate comments
+**Goal:** Suspend general users who continuously do inappropriate or irrelevant comments.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
@@ -277,4 +307,4 @@
 
 **Postcondition(s):**
 * System suspends the account of that specific general user for the specified period.
-* System shall prevent the user from logging in again with another acoount.
+* System shall prevent the user from logging in again with another account.
