@@ -20,7 +20,7 @@ If the user asks for more information, it collects data from the dbpedia page of
 
 ![Chatbot Recommendation](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20web%202.png)
 
-![Chatbot Recommendation](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20android%202.png)
+![Chatbot Recommendation](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20android%202.jpeg)
 
 ## End of Conversation
 
@@ -28,4 +28,4 @@ When the conversation comes to an end, Chatbot waves the user goodbye.
 
 ![End](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20web%203.png)
 
-![End](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20android%203.png)
+![End](https://github.com/bounswe/bounswe2017group4/blob/master/Telegram%20android%203.jpeg)
