@@ -1,6 +1,6 @@
 # Conversation Graph Editor Mockups
 ## Log In
-![Log In](http://i.imgur.com/ZOXIyXp.png)
+![Log In](https://github.com/bounswe/bounswe2017group4/blob/master/CG%20Editor%20Log%20in.png)
 User enters his/her log information.
 
 _(Since CGE can only be used by admins, user has to log in to the system with a username and a password)_
