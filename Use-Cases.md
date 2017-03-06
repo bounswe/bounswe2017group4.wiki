@@ -74,7 +74,7 @@
 **Postcondition(s):**
 * System flags the comment(s) and/or the user(s).
 
-### 1.2.3. Block other user(s)
+### 1.2.5. Block other user(s)
 
 **Actor(s):** General user
 
