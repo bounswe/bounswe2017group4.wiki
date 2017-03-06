@@ -185,7 +185,10 @@
 **Steps:**
 * Admin user may set the new node as start node.
 * Admin user may set the new node as finish node.
-* Admin user shall set a label for the new node.
+* Admin user shall set a name for the new node.
+* Admin user may add an outgoing edge to an existing node or to a new node.
+* Admin user may add comments to the new node.
+* Admin user may set a label for the new node.
 
 **Postcondition(s):**
 * System creates the node with the properties defined by admin user.
@@ -200,15 +203,96 @@
 * Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
 
 **Steps:**
-* Admin user shall select existing two nodes in order to set the edge between them.
+* Admin user may set a label for the new edge.
+* Admin user may select existing two nodes in order to set the edge between them.
  * Admin user shall choose the node new edge will start from.
  * Admin user shall choose the node new edge will point to.
 * Admin user shall set one or more input messages which will trigger the edge when the conversation is on the node specified as FROM node for the edge.
+* Admin user may set a label for the input messages.
 * Admin user shall set an output message for the available input messages which will be texted when the edge is triggered.
+* Admin user may set accessible variables for the new edge.
+* Admin user may set actions for the new edge.
 
 **Postcondition(s):**
 * System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
+
+# 2.2.1.3. Editing Node
+
+**Actor(s):** Admin user
+
+**Goal:** Editing an existing node in the conversation graph.
+
+**Precondition(s):**
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
+* There exists at least one node in the conversation graph.
+
+**Steps:**
+* Admin user may change whether node is a start node.
+* Admin user may change whether node is a finish node.
+* Admin user may change node's name.
+* Admin user may add an outgoing edge to an existing or to a new node.
+* Admin user may edit comments belong to node.
+* Admin user may change node's label.
+
+**Postcondition(s):**
+*System gets the node updated with the newest settings.
+
+### 2.2.1.4 Editing Edge
+
+**Actor(s):** Admin user
+
+**Goal:** Editing an existing edge in the conversation graph.
+
+**Precondition(s):**
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
+* There exists at least one edge in the conversation graph.
+
+**Steps:**
+* Admin user may change the label of edge.
+* Admin user may change the node edge points to.
+* Admin user may change the node edge starts from.
+* Admin user may change the label of input messages of edge.
+* Admin user may edit existing input messages and/or add new input messages of edge.
+* Admin user may change the output message of edge.
+* Admin user may edit the comments of edge.
+* Admin user may change the accessible variables of edge.
+* Admin user may change the actions of edge.
+
+**Postcondition(s):**
+* System gets the edge updated with the newest settings.
+
+### 2.2.1.5. Deleting Node
+
+**Actor(s):** Admin user
+
+**Goal:** Deleting an existing node in the conversation graph.
+
+**Precondition(s):**
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
+* There exists at least one node in the conversation graph.
+
+**Steps:**
+* Admin user may choose an node to delete.
+
+**Postcondition(s):**
+* System removes the chosen node from the conversation graph.
+
+### 2.2.1.6. Deleting Edge
+
+**Actor(s):** Admin user
+
+**Goal:** Deleting an existing edge in the conversation graph.
+
+**Precondition(s):**
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
+* There exists at least one edge in the conversation graph.
+
+**Steps:**
+* Admin user may choose a edge to delete.
+
+**Postcondition(s):**
+* System removes the chosen edge from the conversation graph.
 
 ## 2.2.2. Filter
 
