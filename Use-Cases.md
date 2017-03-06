@@ -72,8 +72,7 @@
 * General user shall be able to flag a comment and also the user who leaves the comment.
 
 **Postcondition(s):**
-* System flags the comment(s) and/or the user(s).
-
+* System sets the flags.
 ### 1.2.5. Block other user(s)
 
 **Actor(s):** General user
