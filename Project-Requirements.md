@@ -1,3 +1,41 @@
+# Glossary
+**action field:**
+ 
+**active node** The node that user resides in the conversation graph at any moment. 
+
+**admin/administrator:**  A user who has rights to change conversation graph and manage the interface of comments and ratings.
+
+**chatbot/bot:** A computer program which communicates with people via Telegram.   
+                        
+**cyclic:** Type of the conversation graph which means that from any active node there can be edges to former nodes.
+
+**conversation graph:** A graph which shows the whole conversation between the user and the chatbot.
+
+**edge:**  Represents what actions should be taken when certain input is given by the user.
+
+**generic user:**  A user which communicates with chatbot via Telegram.
+
+**node:**  Represents states in the conversation
+
+**start node:**  The start state of the conversation.
+
+**finish node:** The last states of the conversation.
+
+**respond:**  The action of chatbot reply to user
+
+**store:**  
+
+**template:**  general template of each sentences expected from user.
+
+**unidirectional:**  The type of edges of the conversation graph which means that the flow of the conversation is
+moving in a single direction.
+
+**variable:**  holds values in templates. ex: My name is $X. $X is the variable
+
+**saved variable:**  
+
+_(Definitions will be added soon)_  
+# Requirements
 ### 1. Functional Requirements
     1.1. User Requirements
         1.1.1. Generic User
