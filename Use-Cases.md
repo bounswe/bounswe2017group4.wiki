@@ -56,6 +56,44 @@
 **Postcondition(s):**
 * System sends reports to admin users.
 
+### 1.2.4. Flag comment(s)/user(s)
+
+**Actor(s):** General user
+
+**Goal:** If the user sees fit, flag other general users and/or their comments about a book.
+
+**Precondition(s):**
+* General user is logged in to the Telegram.
+* General user starts a conversation with Chatbot.
+* General user opens the Comment/Rating Interface.
+
+**Steps:**
+* General user shall be able to see comments of the other users.
+* General user shall be able to flag a comment and also the user who leaves the comment.
+
+**Postcondition(s):**
+* System flags the comment(s) and/or the user(s).
+
+### 1.2.3. Block other user(s)
+
+**Actor(s):** General user
+
+**Goal:** If the user sees fit, block other general user(s).
+
+**Precondition(s):**
+* General user is logged in to the Telegram.
+* General user starts a conversation with Chatbot.
+* General user opens the Comment/Rating Interface.
+
+**Steps:**
+* General user shall be able to see comments of the other users.
+* General user shall be able to block a user if he/she thinks that the user leaves an inappropriate or irrelevant comment.
+
+**Postcondition(s):**
+* System will block the user(s).
+
+
+
 # 2. Admin User
 
 ## 2.1. Account Action
