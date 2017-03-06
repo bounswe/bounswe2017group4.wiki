@@ -169,9 +169,11 @@
 **Postcondition(s):**
 * System gives user an admin user account.
 
-## 2.2. Conversation Graph
+## 2.2. Action
 
-### 2.2.1. Adding New Node
+## 2.2.1. Conversation Graph
+
+### 2.2.1.1. Adding New Node
 
 **Actor(s):** Admin user
 
@@ -188,7 +190,7 @@
 **Postcondition(s):**
 * System creates the node with the properties defined by admin user.
 
-### 2.2.2. Adding New Edge
+### 2.2.1.2. Adding New Edge
 
 **Actor(s):** Admin user
 
@@ -207,6 +209,41 @@
 **Postcondition(s):**
 * System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
+
+## 2.2.2. Filter
+
+### 2.2.2.1. Adding New Filter
+
+**Actor(s):** Admin user
+
+**Goal:** Adding a new filter for searching books.
+
+**Precondition(s):**
+* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
+
+**Steps:**
+* Admin user shall select a new filter.
+* Admin user shall select a filter from filters list.
+
+**Postcondition(s):**
+* System adds the filter as a valid condition.
+
+## 2.2.3. Shut Down
+
+**Actor(s):** Admin user
+
+**Goal:** Shutting down the whole system.
+
+**Precondition(s):**
+* Admin user is logged in to the system.
+
+**Steps:**
+* Admin user shall click the "shut down the system" button.
+* Admin user shall respond as "Yes" to pop up asks if admin is sure.
+
+**Postcondition(s):**
+* System shuts down until admin user opens it.
+* System becomes unvisible to general users.
 
 ## 2.3. Interaction
 
