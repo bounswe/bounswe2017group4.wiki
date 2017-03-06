@@ -71,11 +71,11 @@ Drawing on new archives, current scholarship, his own family papers and a lifeti
 
 **Bot**   - Hi, Mehmet. Nice to see you. Shall we find you a new book?
 
-**User** - I recently read the book Good Omens and want read a similar book
+**User** - I recently read the book Good Omens and want to read a similar one
 
-**Bot**   - Similar as in by the same author?
+**Bot**   - Similar as in by the same author or in the same genre?
 
-**User** - Yea, why not
+**User** - Same author
 
 **Bot**   - Some significant books of Neil Gaiman are: American Gods, Neverwhere, and Trigger Warning
 
