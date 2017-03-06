@@ -13,6 +13,8 @@
 
 **edge:**  Represents what actions should be taken when certain input is given by the user.
 
+**flag:** A sign which represents the users' feelings and can be left other users or their comments.
+
 **generic user:**  A user which communicates with chatbot via Telegram.
 
 **node:**  Represents states in the conversation
@@ -32,7 +34,7 @@ moving in a single direction.
 
 **variable:**  holds values in templates. ex: My name is $X. $X is the variable
 
-**saved variable:**  
+**stored variable:**  
 
 _(Definitions will be added soon)_  
 # Requirements
