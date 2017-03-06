@@ -1,5 +1,5 @@
 # Glossary
-**action field:**
+**action:** Set of rules that are defined by admin to generate an output in conversation graph editor by using API calls.
  
 **active node:** The node that user resides in the conversation graph at any moment. 
 
@@ -17,24 +17,24 @@
 
 **generic user:**  A user which communicates with chatbot via Telegram.
 
-**node:**  Represents states in the conversation
+**node:**  Represents states in the conversation.
 
 **start node:**  The start state of the conversation.
 
 **finish node:** The last states of the conversation.
 
-**respond:**  The action of chatbot reply to user
+**respond:**  The action of chatbot reply to user.
 
-**store:**  
+**store:**  Saving a variable so that variable can be used again later.
 
 **template:**  general template of each sentences expected from user.
 
 **unidirectional:**  The type of edges of the conversation graph which means that the flow of the conversation is
 moving in a single direction.
 
-**variable:**  holds values in templates. ex: My name is $X. $X is the variable
+**variable:**  holds values in templates. ex: My name is $X. $X is the variable.
 
-**stored variable:**  
+ 
 
 _(Definitions will be added soon)_  
 # Requirements
