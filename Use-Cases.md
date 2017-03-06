@@ -217,7 +217,7 @@
 * System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
 
-# 2.2.1.3. Editing Node
+### 2.2.1.3. Editing Node
 
 **Actor(s):** Admin user
 
