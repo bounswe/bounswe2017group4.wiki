@@ -77,6 +77,10 @@ Drawing on new archives, current scholarship, his own family papers and a lifeti
 
 **User** - Same author
 
+**Bot**   - Good Omens has two authors: Neil Gaiman, Terry Pratchett. Which one?
+
+**User** - Gaiman
+
 **Bot**   - Some significant books of Neil Gaiman are: American Gods, Neverwhere, and Trigger Warning
 
 **User** - What is Neverwhere about?
