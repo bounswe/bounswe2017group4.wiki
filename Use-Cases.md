@@ -69,7 +69,7 @@
 
 **Steps:**
 * General user shall be able to see comments of the other users.
-* General user shall be able to choose a flag a comment:
+* General user shall choose a flag:
   * Irrelevant comment
   * Inappropriate comment (Comment that contains inappropriate words)
   * New/inexperienced user
@@ -78,6 +78,7 @@
 
 **Postcondition(s):**
 * System sets the flags.
+
 ### 1.2.5. Block other user(s)
 
 **Actor(s):** General user
