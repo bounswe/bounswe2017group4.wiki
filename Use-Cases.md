@@ -78,7 +78,7 @@
   * User that has some interests similar to mine
   * New/inexperienced user
   * General user with lots of useful contributions
-  * General user with harmful contributions (General user that writes inappropriate or irrelevant comments)
+  * General user with harmful contributions (General user who continuously writes inappropriate or irrelevant comments)
 
 **Postcondition(s):**
 * System sets the flags.
@@ -100,8 +100,6 @@
 
 **Postcondition(s):**
 * System will block the user(s).
-
-
 
 # 2. Admin User
 
@@ -309,7 +307,7 @@
   * Inappropriate comment (Comment that contains inappropriate words)
   * New/inexperienced user
   * General user with lots of useful contributions
-  * General user with harmful contributions (General user that writes inappropriate or irrelevant comments)
+  * General user with harmful contributions (General user who continuously writes inappropriate or irrelevant comments)
   * General user to be deleted soon (Delete the user if the harmful action continues)
 
 **Postcondition(s):**
@@ -339,7 +337,7 @@
 
 **Actor(s):** Admin user
 
-**Goal:** Suspend general users who continuously do inappropriate or irrelevant comments.
+**Goal:** Suspend general users who continuously write inappropriate or irrelevant comments.
 
 **Precondition(s):**
 * Admin user is logged in to the system.
