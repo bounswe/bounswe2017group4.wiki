@@ -69,7 +69,12 @@
 
 **Steps:**
 * General user shall be able to see comments of the other users.
-* General user shall be able to flag a comment and also the user who leaves the comment.
+* General user shall be able to choose a flag a comment:
+  * Irrelevant comment
+  * Inappropriate comment (Comment that contains inappropriate words)
+  * New/inexperienced user
+  * General user with lots of useful contributions
+  * General user with harmful contributions (General user that writes inappropriate or irrelevant comments)
 
 **Postcondition(s):**
 * System sets the flags.
