@@ -1,7 +1,7 @@
 # Glossary
 **action field:**
  
-**active node** The node that user resides in the conversation graph at any moment. 
+**active node:** The node that user resides in the conversation graph at any moment. 
 
 **admin/administrator:**  A user who has rights to change conversation graph and manage the interface of comments and ratings.
 
