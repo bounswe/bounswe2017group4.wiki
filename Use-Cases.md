@@ -70,8 +70,12 @@
 **Steps:**
 * General user shall be able to see comments of the other users.
 * General user shall choose a flag:
+  * Useful comment
+  * Very detailed comment (Comment to be read later)
+  * Comment contains some spoilers
   * Irrelevant comment
   * Inappropriate comment (Comment that contains inappropriate words)
+  * User that has some interests similar to mine
   * New/inexperienced user
   * General user with lots of useful contributions
   * General user with harmful contributions (General user that writes inappropriate or irrelevant comments)
