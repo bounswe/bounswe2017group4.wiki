@@ -2,6 +2,79 @@
 
 ## 1.1. Action
 
+## 1.1.1. Search for a book
+
+**Actor(s):** General user
+
+**Goal:** Search for a book by providing a/multiple search criteria/s to the chatbot.
+
+**Precondition(s):**
+* General user is logged in to the Telegram and starts a conversation with Chatbot.
+
+**Steps:**
+* Chatbot shall ask whether the user wants to search for a book or rate/label/comment one.
+* General user shall initiate searching by providing a search criteria from the possible choices such as price, author, title, genre, subject, keyword, publisher, publishing date, number of pages, language, ratings, ISBN/ISSN.
+
+**Postcondition(s):**
+* Chatbot performs the search and returns the most rated result.
+
+## 1.1.2. Rate a book
+
+**Actor(s):** General user
+
+**Goal:** Rate a book by giving a rating between 0-5.
+
+**Precondition(s):**
+* General user is logged in to the Telegram and initiates a conversation with Chatbot.
+
+**Steps:**
+* Chatbot shall ask whether the user wants to search for a book or rate/label/comment one.
+* General user shall ask for rating a book.
+* Chatbot shall demand a book name to rate.
+* General user shall type in the book name.
+* Chatbot shall find the book and presents ratingbar.
+
+**Postcondition(s):**
+* General user rates the content.
+
+## 1.1.3. Comment on a book
+
+**Actor(s):** General user
+
+**Goal:** Leave comments about a book.
+
+**Precondition(s):**
+* General user is logged in to the Telegram and initiates a conversation with Chatbot.
+
+**Steps:**
+* Chatbot shall ask whether the user wants to search for a book or rate/label/comment one.
+* General user shall ask for leaving a comment.
+* Chatbot shall demand a book name to comment on.
+* General user shall type in the book name.
+* Chatbot shall find the book and displays the comment box.
+
+**Postcondition(s):**
+* User leaves a comment.
+
+## 1.1.4. Label a book
+
+**Actor(s):** General user
+
+**Goal:** Label a book.
+
+**Precondition(s):**
+* General user is logged in to the Telegram and initiates a conversation with Chatbot.
+
+**Steps:**
+* Chatbot shall ask whether the user wants to search for a book or rate/label/comment one.
+* General user shall ask for labelling a book.
+* Chatbot shall demand a book name to label.
+* General user shall type in the book name.
+* Chatbot shall find the book and ask for the label.
+
+**Postcondition(s):**
+* User labels the book.
+
 ## 1.2. Interaction
 
 ### 1.2.1. View other general users' ratings for a book
