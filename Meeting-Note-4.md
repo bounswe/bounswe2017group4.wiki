@@ -1,4 +1,4 @@
-# CMPE352 Group 4 Meeting Note 3
+# CMPE352 Group 4 Meeting Note 4
 
 **Date:** 01/03/2017
 
