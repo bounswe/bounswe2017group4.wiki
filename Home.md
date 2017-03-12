@@ -7,6 +7,7 @@
 * [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
 * [Use Cases] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Cases)
 * [Use Case Diagram] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Diagram)
+* [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group4/wiki/Sequence-Diagrams)
 
 ## Mockups
 
