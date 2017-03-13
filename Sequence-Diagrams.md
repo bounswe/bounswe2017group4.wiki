@@ -6,4 +6,4 @@
 
 # Sequence Diagram for Admin User to Create a Simple CG Project
 ![admin edits CG]
-https://github.com/bounswe/bounswe2017group4/blob/master/sequence%20diagrams/SD%20for%20Admin%20User%20to%20Create%20a%20Simple%20CG%20Project.png
+(https://github.com/bounswe/bounswe2017group4/blob/master/sequence%20diagrams/SD%20for%20Admin%20User%20to%20Create%20a%20Simple%20CG%20Project.png)
