@@ -1,8 +1,4 @@
-# 1. General User
-
-## 1.1. Action
-
-## 1.1.1. Search for a book
+## 1. Search for a book
 
 **Actor(s):** General user
 
@@ -18,7 +14,7 @@
 **Postcondition(s):**
 * Chatbot performs the search and returns the most rated result.
 
-## 1.1.2. Rate a book
+## 2. Rate a book
 
 **Actor(s):** General user
 
@@ -37,7 +33,7 @@
 **Postcondition(s):**
 * General user rates the content.
 
-## 1.1.3. Comment on a book
+## 3. Comment on a book
 
 **Actor(s):** General user
 
@@ -56,7 +52,7 @@
 **Postcondition(s):**
 * User leaves a comment.
 
-## 1.1.4. Label a book
+## 4. Label a book
 
 **Actor(s):** General user
 
@@ -75,9 +71,7 @@
 **Postcondition(s):**
 * User labels the book.
 
-## 1.2. Interaction
-
-### 1.2.1. View other general users' ratings for a book
+## 5. View other general users' ratings for a book
 
 **Actor(s):** General user
 
@@ -94,7 +88,7 @@
 **Postcondition(s):**
 * Chatbot shows the ratings of the book(s).
 
-### 1.2.2. View other general users' comments for a book
+## 6. View other general users' comments for a book
 
 **Actor(s):** General user
 
@@ -111,7 +105,7 @@
 **Postcondition(s):**
 * Chatbot shows the comments of the book(s).
 
-### 1.2.3. Report comment(s)/user(s)
+## 7. Report comment(s)/user(s)
 
 **Actor(s):** General user
 
@@ -129,7 +123,7 @@
 **Postcondition(s):**
 * System sends reports to admin users.
 
-### 1.2.4. Flag comment(s)/user(s)
+## 8. Flag comment(s)/user(s)
 
 **Actor(s):** General user
 
@@ -156,7 +150,7 @@
 **Postcondition(s):**
 * System sets the flags.
 
-### 1.2.5. Block other user(s)
+## 9. Block other user(s)
 
 **Actor(s):** General user
 
@@ -174,11 +168,7 @@
 **Postcondition(s):**
 * System will block the user(s).
 
-# 2. Admin User
-
-## 2.1. Account Action
-
-### 2.1.1. Login
+## 10. Login
 
 **Actor(s):** Admin user
 
@@ -195,7 +185,7 @@
 **Postcondition(s):**
 * System logs in the user with admin user rights.
 
-### 2.1.2. Reset Password
+## 11. Reset Password
 
 **Actor(s):** Admin user
 
@@ -214,7 +204,7 @@
 **Postcondition(s):**
 * System gives admin user a new password.
 
-### 2.1.3. Sign Up
+## 12. Sign Up
 
 **Actor(s):** Admin user
 
@@ -242,11 +232,7 @@
 **Postcondition(s):**
 * System gives user an admin user account.
 
-## 2.2. Action
-
-## 2.2.1. Conversation Graph
-
-### 2.2.1.1. Adding New Node
+## 13. Adding New Node
 
 **Actor(s):** Admin user
 
@@ -266,7 +252,7 @@
 **Postcondition(s):**
 * System creates the node with the properties defined by admin user.
 
-### 2.2.1.2. Adding New Edge
+## 14. Adding New Edge
 
 **Actor(s):** Admin user
 
@@ -290,7 +276,7 @@
 * System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
 
-### 2.2.1.3. Editing Node
+## 15. Editing Node
 
 **Actor(s):** Admin user
 
@@ -311,7 +297,7 @@
 **Postcondition(s):**
 *System gets the node updated with the newest settings.
 
-### 2.2.1.4 Editing Edge
+## 16. Editing Edge
 
 **Actor(s):** Admin user
 
@@ -335,7 +321,7 @@
 **Postcondition(s):**
 * System gets the edge updated with the newest settings.
 
-### 2.2.1.5. Deleting Node
+## 17. Deleting Node
 
 **Actor(s):** Admin user
 
@@ -351,7 +337,7 @@
 **Postcondition(s):**
 * System removes the chosen node from the conversation graph.
 
-### 2.2.1.6. Deleting Edge
+## 18. Deleting Edge
 
 **Actor(s):** Admin user
 
@@ -367,9 +353,7 @@
 **Postcondition(s):**
 * System removes the chosen edge from the conversation graph.
 
-## 2.2.2. Filter
-
-### 2.2.2.1. Adding New Filter
+## 19. Adding New Filter
 
 **Actor(s):** Admin user
 
@@ -385,7 +369,7 @@
 **Postcondition(s):**
 * System adds the filter as a valid condition.
 
-## 2.2.3. Shut Down
+## 20. Shut Down
 
 **Actor(s):** Admin user
 
@@ -402,9 +386,7 @@
 * System shuts down until admin user opens it.
 * System becomes unvisible to general users.
 
-## 2.3. Interaction
-
-### 2.3.1. View all general users
+## 21. View all general users
 
 **Actor(s):** Admin user
 
@@ -428,7 +410,7 @@
 **Postcondition(s):**
 * System shows that specific general user's profile and its information.
 
-### 2.3.2. View all general users' ratings for a book
+## 22. View all general users' ratings for a book
 
 **Actor(s):** Admin user
 
@@ -445,7 +427,7 @@
 **Postcondition(s):**
 * System shows the ratings of the book.
 
-### 2.3.3. View all general users' comments for a book
+## 23. View all general users' comments for a book
 
 **Actor(s):** Admin user
 
@@ -463,7 +445,7 @@
 * System shows the comments of the book.
 * Admin user shall take action for the comments if it is necessary.
 
-### 2.3.4. View reports of comments and general users
+## 24. View reports of comments and general users
 
 **Actor(s):** Admin user
 
@@ -482,7 +464,7 @@
 * System shows the reports.
 * Admin user shall take action for the reports if it is necessary.
 
-### 2.3.5. Flag comments and general users
+## 25. Flag comments and general users
 
 **Actor(s):** Admin user
 
@@ -507,7 +489,7 @@
 **Postcondition(s):**
 * System sets the flags.
 
-### 2.3.6. Delete comments
+## 26. Delete comments
 
 **Actor(s):** Admin user
 
@@ -527,7 +509,7 @@
 **Postcondition(s):**
 * System deletes the comments.
 
-### 2.3.7. Suspend general users
+## 27. Suspend general users
 
 **Actor(s):** Admin user
 
