@@ -35,7 +35,7 @@
  1. Admin user wants chat bot to reply specifically.
  2. Admin user wants chat bot to say "Hello Emre!" when user texts "Hi, I am Emre." or "Hello, I am Emre".
  3. Admin user logs in to Conversation Graph Editor.
- 4. Admin user adds a new node or edits an existing node.
+ 4. Admin user adds a new edge or edits an existing edge.
  5. Admin user adds input messages "Hi, I am $name." and "Hello, I am $name.".
  6. Admin user adds output message "Hello $name!".
 
