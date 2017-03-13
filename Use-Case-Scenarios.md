@@ -12,3 +12,17 @@
 
 * **Postconditions**:
  * Kevin reaches his goal and thanks to his comment, now more people want to read the book.
+
+## Scenario #2
+
+* **Actor**: Hande (A user who is registered to Telegram)
+* **Goal**: See the rating of a book.
+* **Actions**: 
+ 1. Hande wants to buy a book named "Farkındalık" by Osho.
+ 2. Hande wants to see the rating of the book before buying it.
+ 3. Hande opens Chatbot.
+ 4. Hande asks the Chatbot to search the book "Farkındalık".
+ 5. Hande asks the Chatbot to show the rating of the book.
+
+* **Postconditions**:
+ * Hande decides to buy the book immediately after seeing the rating of the book.
