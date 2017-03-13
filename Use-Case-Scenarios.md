@@ -41,4 +41,4 @@
 
 * **Postconditions**:
  * System updates the conditions.
- * Whenever a user texts as "Hi/Hello, I am X", chat bot will reply as "Hello X!".
+ * Whenever a user texts "Hi/Hello, I am X", chat bot will reply as "Hello X!".
