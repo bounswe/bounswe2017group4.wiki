@@ -7,7 +7,7 @@
 * [Use Case Diagram] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Diagram)
 * [Use Case Scenarios] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Scenarios)
 * [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group4/wiki/Sequence-Diagrams)
-* [Class Diagram] (https://github.com/bounswe/bounswe2017group4/blob/master/Class%20Diagram.png)
+* [Class Diagram] (https://github.com/bounswe/bounswe2017group4/wiki/Class-Diagram)
 
 **Mockups**
 
