@@ -2,14 +2,14 @@
 
 ## Project
 
-* [Communication Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
-* [Problem Statement] (https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
-* [Project Requirements] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
-* [Use Cases] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Cases)
-* [Use Case Diagram] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Diagram)
-* [Use Case Scenarios] (https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Scenarios)
-* [Sequence Diagrams] (https://github.com/bounswe/bounswe2017group4/wiki/Sequence-Diagrams)
-* [Class Diagram] (https://github.com/bounswe/bounswe2017group4/wiki/Class-Diagram)
+* [Communication Plan](https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
+* [Problem Statement](https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
+* [Project Requirements](https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
+* [Use Cases](https://github.com/bounswe/bounswe2017group4/wiki/Use-Cases)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Diagram)
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Scenarios)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2017group4/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2017group4/wiki/Class-Diagram)
 
 ## Mockups
 
@@ -19,16 +19,16 @@
 
 ## Research
 
-* [APIs] (https://github.com/bounswe/bounswe2017group4/wiki/APIs)
-* [Slack] (https://github.com/bounswe/bounswe2017group4/wiki/Slack-Research)
+* [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
+* [Slack](https://github.com/bounswe/bounswe2017group4/wiki/Slack-Research)
 
 ## Group Members
 
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
 * [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
 * [Beyza Gül Gürbüz](https://github.com/bounswe/bounswe2017group4/wiki/Beyza-Gül-Gürbüz)
-* [Çağlar Hızlı] (https://github.com/bounswe/bounswe2017group4/wiki/Caglar-Hizli)
-* [İsmail Levent Baş] (https://github.com/bounswe/bounswe2017group4/wiki/İsmail-Levent-Baş)
+* [Çağlar Hızlı](https://github.com/bounswe/bounswe2017group4/wiki/Caglar-Hizli)
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2017group4/wiki/İsmail-Levent-Baş)
 * [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
 * [Umut Barış Öztunç](https://github.com/bounswe/bounswe2017group4/wiki/Umut-Bar%C4%B1%C5%9F-%C3%96ztun%C3%A7)
 * [Tuna Kağan Yılmaz](https://github.com/tkyilmaz/cmpe352/wiki) (Communicator)
