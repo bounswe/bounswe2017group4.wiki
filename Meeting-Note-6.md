@@ -17,14 +17,17 @@
 - [x] Tuna Kağan Yılmaz
 
 ## Objectives:
-*  Decide the milestones and deliverables. 
+*  Decide the milestones and deliverables.
 *  Decide the parts of project plan.
 
 ## Outcomes:
-* Assigned the following tasks:
+* Assigned the following tasks
+  * Project Plan
     * Requirements
     * Mockups
     * Use Cases
+    * Use Case Scenarios
+    * Use Case Diagram
     * Class Diagram
     * Sequence Diagrams
     * Project Name
@@ -32,6 +35,8 @@
     * Implementation
     * Testing
     * Project Presentation
-    * Milestone 1(Requirements and Mockups)
-    * Milestone 2(Use Cases and Diagrams)
-    * Milestone 3(Design, Implementation, Testing)
+  * Milestones
+    * Milestone 1 (Requirements and Mockups)
+    * Milestone 2 (Use Cases, Use Case Scenarios and Diagrams)
+    * Milestone 3 (Naming, Design, Implementation)
+    * Milestone 4 (Testing, Presentation)
