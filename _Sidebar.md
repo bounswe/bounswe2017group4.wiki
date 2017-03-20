@@ -8,6 +8,7 @@
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group4/wiki/Use-Case-Scenarios)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group4/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2017group4/wiki/Class-Diagram)
+* [Project Plan] (https://github.com/bounswe/bounswe2017group4/wiki/Project-Plan)
 
 **Mockups**
 
