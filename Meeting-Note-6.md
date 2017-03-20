@@ -23,20 +23,20 @@
 ## Outcomes:
 * Assigned the following tasks
   * Project Plan
-    * Requirements
-    * Mockups
-    * Use Cases
-    * Use Case Scenarios
-    * Use Case Diagram
-    * Class Diagram
-    * Sequence Diagrams
-    * Project Name
-    * Design
-    * Implementation
-    * Testing
-    * Project Presentation
+    * Requirements(Tuna)(Due:21.03.2017 10.00)
+    * Mockups(Tuna)(Due:21.03.2017 10.00)
+    * Communication Plan(Tuna)(Due:21.03.2017 10.00)
+    * User Stories(Tuna)(Due:21.03.2017 10.00)
+    * Use Cases(Çağlar)(Due:21.03.2017 10.00)
+    * Use Case Scenarios(Çağlar)(Due:21.03.2017 10.00)
+    * Diagrams(Çağlar)(Due:21.03.2017 10.00)
+    * Project Name(Mert)(Due:21.03.2017 10.00)
+    * Design(Çağlar)(Due:21.03.2017 10.00)
+    * Implementation(Mert)(Due:21.03.2017 10.00)
+    * Testing(Mert)(Due:21.03.2017 10.00)
+    * Project Presentation(Mert)(Due:21.03.2017 10.00)
   * Milestones
-    * Milestone 1 (Requirements and Mockups)
+    * Milestone 1 (Requirements and Mockups)(Çağlar)(Due:21.03.2017 10.00)
     * Milestone 2 (Use Cases, Use Case Scenarios and Diagrams)
     * Milestone 3 (Naming, Design, Implementation)
     * Milestone 4 (Testing, Presentation)
