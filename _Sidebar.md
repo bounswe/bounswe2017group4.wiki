@@ -17,7 +17,7 @@
 
 **Milestones**
 
-* [MS1: Requirements](https://github.com/bounswe/bounswe2017group4/wiki/MS1:-Completion-of-Requirements-and-Mockups)
+* [MS1: Requirements and Mockups](https://github.com/bounswe/bounswe2017group4/wiki/MS1:-Completion-of-Requirements-and-Mockups)
 
 **Research**
 
