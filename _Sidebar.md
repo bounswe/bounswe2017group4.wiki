@@ -15,6 +15,10 @@
 * [User Comments and Ratings](https://github.com/bounswe/bounswe2017group4/wiki/Mockup:-User-Comments-and-Ratings)
 * [Telegram User Interface](https://github.com/bounswe/bounswe2017group4/wiki/Telegram-User-Interface)
 
+**Milestones**
+
+* [MS1: Requirements](https://github.com/bounswe/bounswe2017group4/wiki/MS1:-Completion-of-Requirements-and-Mockups)
+
 **Research**
 
 * [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
