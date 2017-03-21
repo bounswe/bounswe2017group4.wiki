@@ -37,6 +37,6 @@
     * Project Presentation(Mert)(Due:21.03.2017 10.00)
   * Milestones
     * Milestone 1 (Requirements and Mockups)(Çağlar)(Due:21.03.2017 10.00)
-    * Milestone 2 (Use Cases, Use Case Scenarios and Diagrams)
+    * Milestone 2 (Use Cases, Use Case Scenarios and Diagrams)(Beyza)(Due:21.03.2017 10.00)
     * Milestone 3 (Naming, Design, Implementation)
     * Milestone 4 (Testing, Presentation)
