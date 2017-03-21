@@ -19,6 +19,7 @@
 **Milestones**
 
 * [MS1: Requirements and Mockups](https://github.com/bounswe/bounswe2017group4/wiki/MS1:-Completion-of-Requirements-and-Mockups)
+* [MS2: Completion of Use Cases & Design Diagrams](https://github.com/bounswe/bounswe2017group4/wiki/MS2:Completion-of-Use-Cases-&-Design-Diagrams)
 
 **Research**
 
