@@ -8,7 +8,7 @@ With **Class Diagram** we construct the structure of our system by showing its o
 
 With **Sequence Diagrams** we have a detailed idea about how our system works by showing how objects operate with one another using which functions. 
 
-Deliverables:
+**Deliverables:**
 
 * Use Case Diagram
 * Use Cases
