@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2017group4/blob/master/Diagrams/ChatBot%20Use%20Case%20Diagram%20v2.png)
+![](https://github.com/bounswe/bounswe2017group4/blob/master/Diagrams/Use%20Case%20Diagram.png)
