@@ -4,7 +4,7 @@
 
 **Time:** 15.00
 
-**Location:** AVS
+**Location:** BM Roof
 
 ## Participants:
 - [ ] Ahmet Mert Yavuz
