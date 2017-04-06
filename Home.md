@@ -49,3 +49,4 @@
 * [Meeting Note 5](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-5)
 * [Meeting Note 6](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-6)
 * [Customer Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Customer-Meeting-Note-2)
+* [Meeting Note 7](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-7)
