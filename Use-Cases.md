@@ -150,25 +150,7 @@
 **Postcondition(s):**
 * System sets the flags.
 
-## 9. Block other user(s)
-
-**Actor(s):** General user
-
-**Goal:** If the user sees fit, block other general user(s).
-
-**Precondition(s):**
-* General user is logged in to the Telegram.
-* General user starts a conversation with Chatbot.
-* General user opens the Comment/Rating Interface.
-
-**Steps:**
-* General user shall be able to see comments of the other users.
-* General user shall be able to block a user if he/she thinks that the user leaves an inappropriate or irrelevant comment.
-
-**Postcondition(s):**
-* System will block the user(s).
-
-## 10. Login
+## 9. Login
 
 **Actor(s):** Admin user
 
@@ -185,7 +167,7 @@
 **Postcondition(s):**
 * System logs in the user with admin user rights.
 
-## 11. Reset Password
+## 10. Reset Password
 
 **Actor(s):** Admin user
 
@@ -204,7 +186,7 @@
 **Postcondition(s):**
 * System gives admin user a new password.
 
-## 12. Sign Up
+## 11. Sign Up
 
 **Actor(s):** Admin user
 
@@ -232,7 +214,7 @@
 **Postcondition(s):**
 * System gives user an admin user account.
 
-## 13. Adding New Node
+## 12. Adding New Node
 
 **Actor(s):** Admin user
 
@@ -252,7 +234,7 @@
 **Postcondition(s):**
 * System creates the node with the properties defined by admin user.
 
-## 14. Adding New Edge
+## 13. Adding New Edge
 
 **Actor(s):** Admin user
 
@@ -276,7 +258,7 @@
 * System creates the edge with the properties defined by admin user.
 * System places the edge between the nodes specified in the conversation graph.
 
-## 15. Editing Node
+## 14. Editing Node
 
 **Actor(s):** Admin user
 
@@ -297,7 +279,7 @@
 **Postcondition(s):**
 *System gets the node updated with the newest settings.
 
-## 16. Editing Edge
+## 15. Editing Edge
 
 **Actor(s):** Admin user
 
@@ -321,7 +303,7 @@
 **Postcondition(s):**
 * System gets the edge updated with the newest settings.
 
-## 17. Deleting Node
+## 16. Deleting Node
 
 **Actor(s):** Admin user
 
@@ -337,7 +319,7 @@
 **Postcondition(s):**
 * System removes the chosen node from the conversation graph.
 
-## 18. Deleting Edge
+## 17. Deleting Edge
 
 **Actor(s):** Admin user
 
@@ -353,23 +335,7 @@
 **Postcondition(s):**
 * System removes the chosen edge from the conversation graph.
 
-## 19. Adding New Filter
-
-**Actor(s):** Admin user
-
-**Goal:** Adding a new filter for searching books.
-
-**Precondition(s):**
-* Admin user is logged in to the Conversation Graph Editor and viewing an existing project.
-
-**Steps:**
-* Admin user shall select a new filter.
-* Admin user shall select a filter from filters list.
-
-**Postcondition(s):**
-* System adds the filter as a valid condition.
-
-## 20. Shut Down
+## 18. Shut Down
 
 **Actor(s):** Admin user
 
@@ -386,7 +352,7 @@
 * System shuts down until admin user opens it.
 * System becomes unvisible to general users.
 
-## 21. View all general users
+## 19. View all general users
 
 **Actor(s):** Admin user
 
@@ -410,7 +376,7 @@
 **Postcondition(s):**
 * System shows that specific general user's profile and its information.
 
-## 22. View all general users' ratings for a book
+## 20. View all general users' ratings for a book
 
 **Actor(s):** Admin user
 
@@ -427,7 +393,7 @@
 **Postcondition(s):**
 * System shows the ratings of the book.
 
-## 23. View all general users' comments for a book
+## 21. View all general users' comments for a book
 
 **Actor(s):** Admin user
 
@@ -445,7 +411,7 @@
 * System shows the comments of the book.
 * Admin user shall take action for the comments if it is necessary.
 
-## 24. View reports of comments and general users
+## 22. View reports of comments and general users
 
 **Actor(s):** Admin user
 
@@ -464,7 +430,7 @@
 * System shows the reports.
 * Admin user shall take action for the reports if it is necessary.
 
-## 25. Flag comments and general users
+## 23. Flag comments and general users
 
 **Actor(s):** Admin user
 
@@ -489,7 +455,7 @@
 **Postcondition(s):**
 * System sets the flags.
 
-## 26. Delete comments
+## 24. Delete comments
 
 **Actor(s):** Admin user
 
@@ -509,7 +475,7 @@
 **Postcondition(s):**
 * System deletes the comments.
 
-## 27. Suspend general users
+## 25. Suspend general users
 
 **Actor(s):** Admin user
 
