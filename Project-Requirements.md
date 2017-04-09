@@ -35,8 +35,7 @@ moving in a single direction.
 **variable:**  holds values in templates. ex: My name is $X. $X is the variable.
 
  
-
-_(Definitions will be added soon)_  
+ 
 # Requirements
 ### 1. Functional Requirements
     1.1. User Requirements
@@ -65,7 +64,6 @@ _(Definitions will be added soon)_
             1.1.1.8. Generic user shall be able to get recommendations about books from ChatBot.
             1.1.1.9. Generic user shall be able to report comments and users.
             1.1.1.10. Generic user shall be able to flag comments and users.
-            1.1.1.11. Generic user shall be able to block other users.
         1.1.2. Admin User
             1.1.2.1. Admin user shall be able to use Conversation Graph Editor Panel (CGEP)
                 1.1.2.1.1. Admin user shall add new nodes to graph.
