@@ -81,14 +81,13 @@ moving in a single direction.
                         1.1.2.1.2.1.4. Admin user shall be able to use variables in "in" part to fetch values from input.
                         1.1.2.1.2.1.5. Admin user shall be able to use stored variables in "out" part for respond.
             1.1.2.2. Admin user shall have a specific password to enter the system.
-            1.1.2.3. Admin user shall be able to add, change or delete filters.
-            1.1.2.4. Admin user shall be able to view each generic user's profile.
-            1.1.2.5. Admin user shall be able to view each generic user's comment and rating for each book.
-            1.1.2.6. Admin user shall be able to view reports of comments and users.
-            1.1.2.7. Admin user shall be able to flag comments and users.
-            1.1.2.8. Admin user shall be able to remove inappropiate comments.
-            1.1.2.9. Admin user shall be able to suspend generic users who continuously do inappropiate comments.
-            1.1.2.10. Admin user shall be able to shut down the system if the system is under attack.
+            1.1.2.3. Admin user shall be able to view each generic user's profile.
+            1.1.2.4. Admin user shall be able to view each generic user's comment and rating for each book.
+            1.1.2.5. Admin user shall be able to view reports of comments and users.
+            1.1.2.6. Admin user shall be able to flag comments and users.
+            1.1.2.7. Admin user shall be able to remove inappropiate comments.
+            1.1.2.8. Admin user shall be able to suspend generic users who continuously do inappropiate comments.
+            1.1.2.9. Admin user shall be able to shut down the system if the system is under attack.
     1.2. System Requirements
         1.2.1. ChatBot shall communicate with the user via Telegram.
         1.2.2. ChatBot shall communicate with the user in a natural language.
