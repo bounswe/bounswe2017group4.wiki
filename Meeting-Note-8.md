@@ -24,7 +24,7 @@
 
 ## Outcomes:
 * Assigned the following tasks (Due date: 08.05.2017) 
-  * Each member will add a method to our API from class diagram 
+  * Each member will add fields and/or methods to our API from class diagram 
   * Each member will write a test case for the Chatbot project's final version and link them with requirements
   * Each member will create a Unittest for each of the API methods
 
