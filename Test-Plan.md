@@ -70,7 +70,7 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Status
 
 **Postconditions:** System shows that specific general user's profile and its information.
 
-## 1. Rate a book
+## 3. Rate a book
 
 **Test Case ID:** 3
 
@@ -100,7 +100,7 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Postconditions:** General user rates the book..
 
-## 1. Rate a book
+## 4. Rate a book
 
 **Test Case ID:** 4
 
