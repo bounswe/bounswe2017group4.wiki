@@ -69,3 +69,62 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Status
 13 | Select to view all account suspensions of that general user | Click the button "View all suspensions" under profile information | All account suspensions of that general user are shown | |
 
 **Postconditions:** System shows that specific general user's profile and its information.
+
+## 1. Rate a book
+
+**Test Case ID:** 3
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Verify that general user can rate a book
+
+**Description:** Tests if the chatbot successfully posts the book rating
+
+**Designed by:** Caglar Hizli
+
+**Design date:** 08/05/2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.1.1.4
+
+**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+
+Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
+------|------------|-----------|---------------|---------------|-------
+1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
+2| Initiate rating action | "Great, I'd like to rate this one." | "Sure, can you please rate between 1-5" | | | 
+3| Rate the book | User clicks on the rating bar | "Thanks for your feedback." | | |
+
+**Postconditions:** General user rates the book..
+
+## 1. Rate a book
+
+**Test Case ID:** 4
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Verify that general user can view book ratings.
+
+**Description:** Tests if the chatbot successfully gets the book rating
+
+**Designed by:** Caglar Hizli
+
+**Design date:** 08/05/2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.1.1.5
+
+**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+
+Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
+------|------------|-----------|---------------|---------------|-------
+1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
+2| View ratings | "Great, can you show me the user ratings?" | 
+
+**Postconditions:** General user rates the book..
