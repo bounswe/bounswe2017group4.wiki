@@ -100,7 +100,7 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Postconditions:** General user rates the book..
 
-## 4. Rate a book
+## 4. View book ratings
 
 **Test Case ID:** 4
 
@@ -125,9 +125,9 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
 1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
-2| View ratings | "Great, can you show me the user ratings?" | 
+2| View ratings | "Great, can you show me the user ratings?" | "8 users: 9/10 ![](https://github.com/bounswe/bounswe2017group4/blob/master/Mockups/mockup%20for%20user%20comments%20and%20ratings/rating_bar_small.png)"
 
-**Postconditions:** General user rates the book..
+**Postconditions:** General user views the book rating..
 
 ## 5. Write a comment about a book
 
