@@ -1,4 +1,5 @@
 # Test Cases
+
 ## 1. Search for a book
 
 **Test Case ID:** 1
@@ -11,7 +12,11 @@
 
 **Designed by:** Ahmet Mert YAVUZ
 
+**Design date:** 07/05/2017
+
 **Executed by:**
+
+**Execution date:**
 
 **Related Requirements:** 1.1.1.1.4, 1.1.1.1.11, 1.2.1, 1.2.2, 1.2.4. 1.2.5, 1.2.6.
 
