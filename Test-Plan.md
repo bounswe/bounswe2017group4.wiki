@@ -128,3 +128,34 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 2| View ratings | "Great, can you show me the user ratings?" | 
 
 **Postconditions:** General user rates the book..
+
+## 5. Write a comment about a book
+
+**Test Case ID:** 5
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Verify that general user can write a comment about a book
+
+**Description:** Tests if the chatbot successfully stores the comment about the book
+
+**Designed by:** Tuna Kağan Yılmaz
+
+**Design date:** 07/05/2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.1.1.6
+
+**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+
+Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
+------|------------|-----------|---------------|---------------|-------
+1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
+2| Initiate comment action | "Great, I'd like to write a comment about this book." | "Sure, you can write your comment | | | 
+3| Leave the comment | User writes comment via Telegram | "No ordinary fantasy full of pointless quests and overblown drama. " | | |
+4| Store the comment | User's comment stored in database | "Thanks for your comment"|
+
+**Postconditions:** General user writes a comment about a book.
