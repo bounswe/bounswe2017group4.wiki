@@ -6,9 +6,9 @@
 
 **Test Priority:** High
 
-**Test Scenario:** To search book generic user uses the chatbot
+**Test Scenario:** Verify that general user can search for a book
 
-**Description:** Tests if chatbot returns asked book(s) to generic user
+**Description:** Tests if chatbot returns asked book(s) to general user
 
 **Designed by:** Ahmet Mert YAVUZ
 
@@ -28,4 +28,44 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 2| Narrowing | "Yes, suggest me a high rated one" | "Okay, _The Name of the Wind_ is a high rated book, do you want to see it | | | 
 3| Confirmation | "Yes" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
 
-**Postconditions:** Generic user finds a book he/she is interested.
+**Postconditions:** General user finds a book he/she is interested.
+
+## 2. View all general users
+
+**Test Case ID:** 2
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Verify that admin user can view all general user profiles
+
+**Description:** Tests if chatbot returns asked general user profile(s) to admin user
+
+**Designed by:** Berk EROL
+
+**Design date:** 07/05/2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.1.2.3., 1.1.2.4., 1.1.2.5.
+
+**Preconditions:** Admin user is logged in to the system and browses the general users.
+
+Steps | Test Steps | Test Data | Expected Result | Actual Result | Status 
+------|------------|-----------|-----------------|---------------|-------
+1 | Select a general user | Click the general user chosen from the list | General profile information is shown | |
+2 | Select to view all books of that general user | Click the button "View all books" under profile information | All books which are searched, viewed and read by that general user are shown | |
+3 | Select to view all books searched by that general user | Click the button "View all searched books" under all books | All books searched by that general user are shown | |
+4 | Select to view all books viewed by that general user | Click the button "View all viewed books" under all books | All books viewed by that general user are shown | |
+5 | Select to view all books read by that general user | Click the button "View all read books" under all books | All books read by that general user are shown | |
+6 | Select to view all ratings of that general user | Click the button "View all ratings" under profile information | All ratings of that general user are shown | |
+7 | Select to view all comments of that general user | Click the button "View all comments" under profile information | All comments of that general user are shown | |
+8 | Select to view all deleted comments of that general user | Click the button "View all deleted comments" under comments | All deleted comments of that general user are shown | |
+9 | Select to view all reports of its comments | Click the button "View all reports" under comments | All reports of its comments are shown | |
+10 | Select to view all flags of its comments | Click the button "View all flags" under comments | All flags of its comments are shown | |
+11 | Select to view all reports of that general user | Click the button "View all reports"  under profile information | All reports of that general user are shown | |
+12 | Select to view all flags of that general user | Click the button "View all flags" under profile information | All flags of that general user are shown | |
+13 | Select to view all account suspensions of that general user | Click the button "View all suspensions" under profile information | All account suspensions of that general user are shown | |
+
+**Postconditions:** System shows that specific general user's profile and its information.
