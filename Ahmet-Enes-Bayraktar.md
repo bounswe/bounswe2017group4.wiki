@@ -1,6 +1,6 @@
 I am a Computer Engineering student at Bogazici University.
 
-**Languages**
+**Languages & Skills**
 
 C, C#, Rust, Go
 
