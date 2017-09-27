@@ -119,6 +119,10 @@ moving in a single direction.
             2.3.2.3. A witness server shall be present.
     2.4. Compatibility
         2.4.1 System shall be compatible with Windows, Linux, MacOS, Android and iOS.
+            2.4.1.1 System shall work on Android 4.2 or higher versions.
+            2.4.1.2 System shall work on iOS 9 or higher versions.
+            2.4.1.3 System shall work on Windows XP or higher versions.
+            2.4.1.4 System shall work on MacOS 10.4 or higher versions.
     2.5. Efficiency
         2.5.1. Space efficiency
             2.5.1.1. Database backups older than 30 days shall be deleted.
