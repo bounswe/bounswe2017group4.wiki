@@ -28,6 +28,7 @@
 
 * [APIs](https://github.com/bounswe/bounswe2017group4/wiki/APIs)
 * [Slack](https://github.com/bounswe/bounswe2017group4/wiki/Slack-Research)
+* [Intent from User's Utterances](https://github.com/bounswe/bounswe2017group4/wiki/Intent-from-user's-utterances)
 
 ## Group Members
 
