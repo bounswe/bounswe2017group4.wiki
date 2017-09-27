@@ -3,7 +3,8 @@ When I searched how to extract users' utterance while they are texting with chat
 
 Here in their default example, system can understand the sentence is about alarm_set and stores it as **intent** . As entities it extracts the time value, understands it is making the alarm on and sets **on_off** value as on.
 
-For better understanding,you can try their demo product which is parsing your speech and firstly changes the text variable into your sentence then decides on a logical intent.You can make changes in the house interactively by speaking.Here is a screenshot.
+For better understanding,you can try their demo product which is parsing your speech and firstly changes the **text** variable into your sentence then decides on a logical **intent**.You can make changes in the house interactively by speaking. https://labs.wit.ai/demo/index.html
+Here is a screenshot.
 ![witAiDemo](https://github.com/bounswe/bounswe2017group4/blob/master/Wiki%20Page%20Images/Intent%20from%20user's%20utterances/wit_Ai.jpg)
 
 I started a new project to see if I can add sentences similar to our chatbot project and fetch key words. Here are some examples.
