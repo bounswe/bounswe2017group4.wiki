@@ -2,6 +2,7 @@
 
 ## Project
 
+* [Project Description](https://github.com/bounswe/bounswe2017group4/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
 * [Problem Statement](https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
 * [Project Requirements](https://github.com/bounswe/bounswe2017group4/wiki/Project-Requirements)
