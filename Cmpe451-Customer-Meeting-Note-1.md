@@ -29,3 +29,4 @@
 * Chatbot will ask whether user wants their comments to be public to the other users. If yes, comment will be shown to other users with his/her username. If not, comment will be shown as anonymous.
 * At the end of the conversation if user wants to buy a particular book, chatbot direct user to Amazon.
 * We will remove the requirement 1.1.2.6. "Admin user shall be able to flag comments and users."
+* We will divide the project into modules according to our requirements in order to see our progress of implementation. We will revise our project plan and add these modules.
