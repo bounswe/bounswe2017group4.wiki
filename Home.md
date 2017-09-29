@@ -67,4 +67,4 @@
 ## Cmpe451 Meeting Notes
 
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-1)
-* [Customer Meeting ](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Customer-Meeting-Note-1)
+* [Customer Meeting 1](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Customer-Meeting-Note-1)
