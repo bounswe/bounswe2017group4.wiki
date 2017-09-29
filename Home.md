@@ -38,9 +38,10 @@
 * [Tuna Kağan Yılmaz](https://github.com/bounswe/bounswe2017group4/wiki/Tuna-Kagan-Yilmaz) (Communicator)
 * [Güney Dündar](https://github.com/bounswe/bounswe2017group4/wiki/Guney-Dundar)
 * [Özer Biber](https://github.com/bounswe/bounswe2017group4/wiki/%C3%96zer-Biber)
-* [Selim Abenyakar]
+* [Selim Abenyakar](https://github.com/bounswe/bounswe2017group4/wiki/Selim-Abenyakar)
+* [Güneykan Özgül](https://github.com/bounswe/bounswe2017group4/wiki/Güneykan-Özgül)
 * [Emre Ün]
-* [Güneykan Özgül]
+
 
 ## Former Members
 
