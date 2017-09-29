@@ -5,7 +5,9 @@
 
 **admin/administrator:**  A user who has rights to change conversation graph and manage the interface of comments and ratings.
 
-**chatbot/bot:** A computer program which communicates with people via Telegram.   
+**chatbot/bot:** A computer program which communicates with people via Telegram.
+
+**chit-chat:** A set of questions chatbot asks to the users to learn about their interests. 
                         
 **cyclic:** Type of the conversation graph which means that from any active node there can be edges to former nodes.
 
@@ -64,6 +66,10 @@ moving in a single direction.
             1.1.1.8. Generic user shall be able to get recommendations about books from ChatBot.
             1.1.1.9. Generic user shall be able to report comments and users.
             1.1.1.10. Generic user shall be able to flag comments and users.
+            1.1.1.11. Generic user shall be able to get the link from Amazon to buy a book 
+            1.1.1.12. Generic user shall be able to view her/his all comments.
+            1.1.1.12. Generic user shall be able to comment anonymously or publicly which way she/he desires
+            1.1.1.13. Generic user shall be able to skip chit-chat 
         1.1.2. Admin User
             1.1.2.1. Admin user shall be able to use Conversation Graph Editor Panel (CGEP)
                 1.1.2.1.1. Admin user shall add new nodes to graph.
@@ -104,6 +110,7 @@ moving in a single direction.
             1.2.7.2. System shall be able to send variables to an API.
             1.2.7.3. System shall be able to retrieve information from API.
             1.2.7.4. System shall be able to use retrieved information to generate output.
+        1.2.8. Chatbot shall do chit-chat to learn user's interests.
 
 ### 2.	Non-Functional Requirements
     2.1. Accessibility
