@@ -30,20 +30,26 @@
 
 **Group Members**
 
+* [Ahmet Enes Bayraktar](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Enes-Bayraktar)
 * [Ahmet Mert Yavuz](https://github.com/bounswe/bounswe2017group4/wiki/Ahmet-Mert-Yavuz)
-* [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
 * [Beyza Gül Gürbüz](https://github.com/bounswe/bounswe2017group4/wiki/Beyza-Gül-Gürbüz)
-* [Çağlar Hızlı](https://github.com/bounswe/bounswe2017group4/wiki/Caglar-Hizli)
-* [İsmail Levent Baş](https://github.com/bounswe/bounswe2017group4/wiki/İsmail-Levent-Baş)
-* [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
-* [Umut Barış Öztunç](https://github.com/bounswe/bounswe2017group4/wiki/Umut-Bar%C4%B1%C5%9F-%C3%96ztun%C3%A7)
 * [Tuna Kağan Yılmaz](https://github.com/bounswe/bounswe2017group4/wiki/Tuna-Kagan-Yilmaz)
 * [Güney Dündar](https://github.com/bounswe/bounswe2017group4/wiki/Guney-Dundar)
 * [Selim Abenyakar](https://github.com/bounswe/bounswe2017group4/wiki/Selim-Abenyakar)
 * [Güneykan Özgül](https://github.com/bounswe/bounswe2017group4/wiki/Güneykan-Özgül)
 * [Özer Biber](https://github.com/bounswe/bounswe2017group4/wiki/%C3%96zer-Biber)
+* [Emre Ün]
 
-**Meeting Notes**
+
+**Former Members**
+
+* [Berk Erol](https://github.com/bounswe/bounswe2017group4/wiki/Berk-Erol)
+* [Çağlar Hızlı](https://github.com/bounswe/bounswe2017group4/wiki/Caglar-Hizli)
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2017group4/wiki/İsmail-Levent-Baş)
+* [Mehmet Köse](https://github.com/bounswe/bounswe2017group4/wiki/Mehmet-Kose)
+* [Umut Barış Öztunç](https://github.com/bounswe/bounswe2017group4/wiki/Umut-Bar%C4%B1%C5%9F-%C3%96ztun%C3%A7)
+
+**Cmpe352 Meeting Notes**
 
 * [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-1)
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-2)
@@ -55,4 +61,7 @@
 * [Customer Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Customer-Meeting-Note-2)
 * [Meeting Note 7](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-7)
 * [Meeting Note 8](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-8)
-* [Meeting Note 9](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-9)
+
+**Cmpe451 Meeting Notes**
+
+* [Meeting Note 1](https://github.com/bounswe/bounswe2017group4/wiki/Meeting-Note-9)
