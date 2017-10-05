@@ -41,7 +41,7 @@
 * [Özer Biber](https://github.com/bounswe/bounswe2017group4/wiki/%C3%96zer-Biber)
 * [Selim Abenyakar](https://github.com/bounswe/bounswe2017group4/wiki/Selim-Abenyakar)
 * [Güneykan Özgül](https://github.com/bounswe/bounswe2017group4/wiki/Güneykan-Özgül)
-* [Emre Ün]
+* [Emre Ün](https://github.com/bounswe/bounswe2017group4/wiki/Emre-Ün)
 
 
 ## Former Members
