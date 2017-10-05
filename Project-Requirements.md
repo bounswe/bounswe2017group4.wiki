@@ -58,14 +58,12 @@ moving in a single direction.
             1.1.1.2. Generic user shall view books which are sorted by
                 1.1.1.2.1. Classification Type
                 1.1.1.2.2. Category that the user selected
-            1.1.1.3. Generic user shall be able to label books.
             1.1.1.4. Generic user shall be able to rate books.
             1.1.1.5. Generic user shall be able to view other users' ratings.
             1.1.1.6. Generic user shall be able to write comments for books.
             1.1.1.7. Generic user shall be able to view other users' comments.
             1.1.1.8. Generic user shall be able to get recommendations about books from ChatBot.
             1.1.1.9. Generic user shall be able to report comments and users.
-            1.1.1.10. Generic user shall be able to flag comments and users.
             1.1.1.11. Generic user shall be able to get the link from Amazon to buy a book 
             1.1.1.12. Generic user shall be able to view her/his all comments.
             1.1.1.12. Generic user shall be able to comment anonymously or publicly which way she/he desires
@@ -90,7 +88,6 @@ moving in a single direction.
             1.1.2.3. Admin user shall be able to view each generic user's profile.
             1.1.2.4. Admin user shall be able to view each generic user's comment and rating for each book.
             1.1.2.5. Admin user shall be able to view reports of comments and users.
-            1.1.2.6. Admin user shall be able to flag comments and users.
             1.1.2.7. Admin user shall be able to remove inappropiate comments.
             1.1.2.8. Admin user shall be able to suspend generic users who continuously do inappropiate comments.
             1.1.2.9. Admin user shall be able to shut down the system if the system is under attack.
@@ -111,6 +108,7 @@ moving in a single direction.
             1.2.7.3. System shall be able to retrieve information from API.
             1.2.7.4. System shall be able to use retrieved information to generate output.
         1.2.8. Chatbot shall do chit-chat to learn user's interests.
+            1.2.8.1. Each user's interests shall be kept in DB.
 
 ### 2.	Non-Functional Requirements
     2.1. Accessibility
