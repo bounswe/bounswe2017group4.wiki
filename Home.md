@@ -72,3 +72,4 @@
 * [Customer Meeting 1](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Customer-Meeting-Note-1)
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-2)
 * [Meeting Note 3](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-3)
+* [Meeting Note 4](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-4)
