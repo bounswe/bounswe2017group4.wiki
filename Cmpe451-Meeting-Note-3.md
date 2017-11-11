@@ -15,6 +15,7 @@
 - [x] Özer Biber
 - [x] Selim Abenyakar
 - [x] Tuna Kağan Yılmaz
+- [x] Emre Ün
 
 ## Objectives:
 *  Dividing the team into groups(backend, frontend)
