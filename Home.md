@@ -73,3 +73,4 @@
 * [Meeting Note 2](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-2)
 * [Meeting Note 3](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-3)
 * [Meeting Note 4](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe451-Meeting-Note-4)
+* [Meeting Note 5](https://github.com/bounswe/bounswe2017group4/wiki/Cmpe-Meeting-Note-5)
