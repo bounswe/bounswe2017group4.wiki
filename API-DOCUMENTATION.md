@@ -1,5 +1,24 @@
 # Endpoints
 
+## Verify Admin[GET]
+
+**Parameters:**
+
+* name(required)
+* password(required)
+
+**Request:**
+
+`http -a username:password http://18.194.230.124:8000/isAdmin?name=admin&password=123456
+
+**Response:**
+
+Code: 200, OK
+
+```
+true
+```
+
 ## Get all Ratings of a Book [GET]
 
 **Parameters:**
@@ -8,7 +27,7 @@
 
 **Request:**
 
-`http -a username:password http://18.194.230.124:8000/getRatings/?book_id=1
+`http -a username:password http://18.194.230.124:8000/getRatings?book_id=1
 
 **Response:**
 
@@ -48,7 +67,7 @@ Code: 200, OK
 
 **Request:**
 
-`http -a username:password http://18.194.230.124:8000/getComments/?book_id=1
+`http -a username:password http://18.194.230.124:8000/getComments?book_id=1
 
 **Response:**
 
