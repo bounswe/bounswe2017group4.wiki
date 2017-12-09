@@ -2,6 +2,7 @@
 
 ## Project
 
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2017group4/blob/master/Reports/Milestone2.pdf)
 * [API DOCUMENTATION](https://github.com/bounswe/bounswe2017group4/wiki/API-DOCUMENTATION)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group4/blob/master/Reports/Milestone1%20.pdf)
 * [Project Description](https://github.com/bounswe/bounswe2017group4/wiki/Project-Description)
