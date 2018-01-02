@@ -1,7 +1,7 @@
 # CMPE352/451 Group 4 Wiki
 
 ## Project
-
+* [User Manual](https://github.com/bounswe/bounswe2017group4/blob/master/Manual/User%20Manual%20for%20BookBot.pdf)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2017group4/blob/master/Reports/Milestone2.pdf)
 * [API DOCUMENTATION](https://github.com/bounswe/bounswe2017group4/wiki/API-DOCUMENTATION)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group4/blob/master/Reports/Milestone1%20.pdf)
