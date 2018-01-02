@@ -114,33 +114,31 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Postconditions:** User can use the link from answer to buy the book.
 
-## 5. Write a comment about a book
+## 5. Rate a book
 
 **Test Case ID:** 5
 
 **Test Priority:** Moderate
 
-**Test Scenario:** Verify that general user can write a comment about a book
+**Test Scenario:** Verify that the user can rate a book
 
-**Description:** Tests if the chatbot successfully stores the comment about the book
+**Description:** Test if the user can rate on a book
 
-**Designed by:** Tuna Kağan Yılmaz
+**Designed by:** Ahmet Enes BAYRAKTAR
 
-**Design date:** 07/05/2017
+**Design date:** 01/02/2018
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 1.1.1.6
+**Related Requirements:**
 
-**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+**Preconditions:** After test case 4, bot asks the user whether s/he wants to give feedback or rate.
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
-1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
-2| Initiate comment action | "Great, I'd like to write a comment about this book." | "Sure, you can write your comment | | | 
-3| Leave the comment | User writes comment via Telegram | "No ordinary fantasy full of pointless quests and overblown drama. " | | |
-4| Store the comment | User's comment stored in database | "Thanks for your comment"|
+1| Select to rate the book | Rate book | What is your rating for this book?(1-5) | What is your rating for this book?(1-5) | OK | 
+2| Give a rating | 3 | I have saved your rating | I have saved your rating | OK |
 
-**Postconditions:** General user writes a comment about a book.
+**Postconditions:** Bot saves the ratings
