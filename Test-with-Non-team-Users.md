@@ -30,43 +30,31 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Postconditions:** User is asked which book type s/he reads most.
 
-## 2. View all general users
+## 2. Get book preferences of the user
 
 **Test Case ID:** 2
 
 **Test Priority:** Moderate
 
-**Test Scenario:** Verify that admin user can view all general user profiles
+**Test Scenario:** Verify that user is asked which book type s/he reads most.
 
-**Description:** Tests if chatbot returns asked general user profile(s) to admin user
+**Description:** Tests if bot asks to the user which book type s/he reads most
 
-**Designed by:** Berk EROL
+**Designed by:** Ahmet Enes BAYRAKTAR
 
-**Design date:** 07/05/2017
+**Design date:** 02/01/2018
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 1.1.2.3., 1.1.2.4., 1.1.2.5.
+**Related Requirements:**
 
-**Preconditions:** Admin user is logged in to the system and browses the general users.
+**Preconditions:** User has talked with bot and given his/her name to the bot.(Test case 1 is completed)As a result bot asks "Which book type do you read most?"
 
 Steps | Test Steps | Test Data | Expected Result | Actual Result | Status 
 ------|------------|-----------|-----------------|---------------|-------
-1 | Select a general user | Click the general user chosen from the list | General profile information is shown | |
-2 | Select to view all books of that general user | Click the button "View all books" under profile information | All books which are searched, viewed and read by that general user are shown | |
-3 | Select to view all books searched by that general user | Click the button "View all searched books" under all books | All books searched by that general user are shown | |
-4 | Select to view all books viewed by that general user | Click the button "View all viewed books" under all books | All books viewed by that general user are shown | |
-5 | Select to view all books read by that general user | Click the button "View all read books" under all books | All books read by that general user are shown | |
-6 | Select to view all ratings of that general user | Click the button "View all ratings" under profile information | All ratings of that general user are shown | |
-7 | Select to view all comments of that general user | Click the button "View all comments" under profile information | All comments of that general user are shown | |
-8 | Select to view all deleted comments of that general user | Click the button "View all deleted comments" under comments | All deleted comments of that general user are shown | |
-9 | Select to view all reports of its comments | Click the button "View all reports" under comments | All reports of its comments are shown | |
-10 | Select to view all flags of its comments | Click the button "View all flags" under comments | All flags of its comments are shown | |
-11 | Select to view all reports of that general user | Click the button "View all reports"  under profile information | All reports of that general user are shown | |
-12 | Select to view all flags of that general user | Click the button "View all flags" under profile information | All flags of that general user are shown | |
-13 | Select to view all account suspensions of that general user | Click the button "View all suspensions" under profile information | All account suspensions of that general user are shown | |
+1 | Write a book type | I like philosophy books | I have saved that you like philosophy books | I have saved that you like philosophy books | OK |
 
 **Postconditions:** System shows that specific general user's profile and its information.
 
