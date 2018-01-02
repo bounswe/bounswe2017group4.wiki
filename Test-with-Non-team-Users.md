@@ -1,30 +1,30 @@
 # Test Cases
 
-## 1. Search for a book
+## 1. Learn the name of the user
 
 **Test Case ID:** 1
 
 **Test Priority:** High
 
-**Test Scenario:** Verify that general user can search for a book
+**Test Scenario:** Verify that bot can understand the name of the user
 
-**Description:** Tests if chatbot returns asked book(s) to general user
+**Description:** Test that bot ask appropriate questions and answers accordingly.
 
-**Designed by:** Ahmet Mert YAVUZ
+**Designed by:** Ahmet Enes BAYRAKTAR
 
-**Design date:** 07/05/2017
+**Design date:** 02/01/2018
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 1.1.1.1.4, 1.1.1.1.11, 1.2.1, 1.2.2, 1.2.4. 1.2.5, 1.2.6.
+**Related Requirements:**
 
-**Preconditions:** User is logged in to Telegram and opened chatbot.
+**Preconditions:** User is logged in to Telegram and opened chatbot .
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
-1| Search for a book | "I like fantastic books" | "Nice, I found 2895 books, would you like to narrow it down?" | | |
+1| Enter start command | "/start" | "Hello there,this is ChatBot\nDo you want to chitchat with me for some details" | "Hello there,this is ChatBot\nDo you want to chitchat with me for some details" | OK |
 2| Narrowing | "Yes, suggest me a high rated one" | "Okay, _The Name of the Wind_ is a high rated book, do you want to see it | | | 
 3| Confirmation | "Yes" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
 
