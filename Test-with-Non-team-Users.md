@@ -86,34 +86,33 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Postconditions:**
 
-## 4. View book ratings
+## 4. Show detail of the selected book
 
 **Test Case ID:** 4
 
-**Test Priority:** Moderate
+**Test Priority:** High
 
-**Test Scenario:** Verify that general user can view book ratings.
+**Test Scenario:** Verify that bot can show the detail of the selected book.
 
-**Description:** Tests if the chatbot successfully gets the book rating
+**Description:** Tests if the bot gives a detail about the selected book.
 
-**Designed by:** Caglar Hizli
+**Designed by:** Ahmet Enes BAYRAKTAR
 
-**Design date:** 08/05/2017
+**Design date:** 01/02/2018
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 1.1.1.5
+**Related Requirements:**
 
-**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+**Preconditions:** After test case 3
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
-1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
-2| View ratings | "Great, can you show me the user ratings?" | "8 users: 9/10 ![](https://github.com/bounswe/bounswe2017group4/blob/master/Mockups/mockup%20for%20user%20comments%20and%20ratings/rating_bar_small.png)"
+1| Select a book from the list | Show me the details of the first one | Detail of the selected book | Detail of the selected book | OK |
 
-**Postconditions:** General user views the book rating..
+**Postconditions:** User can use the link from answer to buy the book.
 
 ## 5. Write a comment about a book
 
