@@ -28,7 +28,7 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 2| Answer yes| Yes | What is your name? | What is your name? | OK | 
 3| Enter your name | My name is ece | So ece is your name, nice to meet you | So ece is your name, nice to meet you | OK |
 
-**Postconditions:** User is asked which book type s/he reads most.
+**Postconditions:** Bot saves the name of the user. User is asked which book type s/he reads most.
 
 ## 2. Get book preferences of the user
 
@@ -56,7 +56,7 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Status
 ------|------------|-----------|-----------------|---------------|-------
 1 | Write a book type | I like philosophy books | I have saved that you like philosophy books | I have saved that you like philosophy books | OK |
 
-**Postconditions:** System shows that specific general user's profile and its information.
+**Postconditions:** Bot saves the preferences of the user.
 
 ## 3. Rate a book
 
