@@ -24,7 +24,7 @@
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
-1| Enter start command | "/start" | "Hello there,this is ChatBot\nDo you want to chitchat with me for some details" | "Hello there,this is ChatBot\nDo you want to chitchat with me for some details" | OK |
+1| Enter start command | /start | Hello there,this is ChatBot. Do you want to chitchat with me for some details | Hello there,this is ChatBot. Do you want to chitchat with me for some details | OK |
 2| Narrowing | "Yes, suggest me a high rated one" | "Okay, _The Name of the Wind_ is a high rated book, do you want to see it | | | 
 3| Confirmation | "Yes" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
 
