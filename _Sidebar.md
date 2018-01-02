@@ -1,5 +1,5 @@
 **Project**
-
+* [User Manual](https://github.com/bounswe/bounswe2017group4/blob/master/Manual/User%20Manual%20for%20BookBot.pdf)
 * [Project Description](https://github.com/bounswe/bounswe2017group4/wiki/Project-Description)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group4/wiki/Communication-Plan)
 * [Problem Statement](https://github.com/bounswe/bounswe2017group4/wiki/Problem-Statement)
