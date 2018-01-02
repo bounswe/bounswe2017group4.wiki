@@ -134,7 +134,7 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Related Requirements:**
 
-**Preconditions:** After test case 4, bot asks the user whether s/he wants to give feedback or rate.
+**Preconditions:** After test case 4, bot asks to the user whether s/he wants to give feedback or rate.
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
