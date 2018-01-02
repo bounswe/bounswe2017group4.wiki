@@ -16,6 +16,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2017group4/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2017group4/wiki/Project-Plan)
 * [Test Plan](https://github.com/bounswe/bounswe2017group4/wiki/Test-Plan)
+* [Test with Non-team Users](https://github.com/bounswe/bounswe2017group4/wiki/Test-with-Non-team-Users)
 
 ## Mockups
 
