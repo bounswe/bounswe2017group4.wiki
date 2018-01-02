@@ -50,7 +50,7 @@ Steps | Test Steps | Test Data | Expected Data | Actual Result | Status
 
 **Related Requirements:**
 
-**Preconditions:** User has talked with bot and given his/her name to the bot.(Test case 1 is completed)As a result bot asks "Which book type do you read most?"
+**Preconditions:** As a result of Test case 1, bot asks "Which book type do you read most?"
 
 Steps | Test Steps | Test Data | Expected Result | Actual Result | Status 
 ------|------------|-----------|-----------------|---------------|-------
@@ -58,35 +58,33 @@ Steps | Test Steps | Test Data | Expected Result | Actual Result | Status
 
 **Postconditions:** Bot saves the preferences of the user.
 
-## 3. Rate a book
+## 3. Search books by genre
 
 **Test Case ID:** 3
 
-**Test Priority:** Moderate
+**Test Priority:** High
 
-**Test Scenario:** Verify that general user can rate a book
+**Test Scenario:** Verify that user can search books by genre
 
-**Description:** Tests if the chatbot successfully posts the book rating
+**Description:** Tests if the bot returns a list of books for the given genre.
 
-**Designed by:** Caglar Hizli
+**Designed by:** Ahmet Enes BAYRAKTAR
 
-**Design date:** 08/05/2017
+**Design date:** 02/01/2018
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 1.1.1.4
+**Related Requirements:**
 
-**Preconditions:** User logs into Telegram, opens chatbot and successfully queries about a book.
+**Preconditions:** As a result of test case 2 or 1, bot says Let's try something new,search books now.
 
 Steps | Test Steps | Test Data | Expected Data | Actual Result | Status 
 ------|------------|-----------|---------------|---------------|-------
-1| Search for a book | "I'm looking for The Name of the Wind" | "Here is the info about _The Name of the Wind_:<br>The Name of the Wind is a fantasy novel by Patrick Rothfuss, the first book in a series called The Kingkiller Chronicle.<br>**Originally published:** 27 March 2007<br>**Author:** Patrick Rothfuss<br>**Series:** The Kingkiller Chronicle<br>**Followed by:** The Wise Man's Fear<br>**Genre:** Heroic fantasy<br>**Characters:** Denna, Ambrose Jakis, Devan Lochees, Kvothe, Bast" | | |
-2| Initiate rating action | "Great, I'd like to rate this one." | "Sure, can you please rate between 1-5" | | | 
-3| Rate the book | User clicks on the rating bar | "Thanks for your feedback." | | |
+1| Search for a book | Show me philosophy books | List of books | List of books | OK |
 
-**Postconditions:** General user rates the book..
+**Postconditions:**
 
 ## 4. View book ratings
 
