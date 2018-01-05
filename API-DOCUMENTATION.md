@@ -1,3 +1,8 @@
+Here is the Backend API Documentation.
+There are some examples written in the documentation.
+You can also see some examples in [this](https://github.com/bounswe/bounswe2017group4/blob/master/group4API.postman_collection.json) file which is exported from POSTMAN.
+
+
 # Endpoints
 
 ## Verify Admin[GET]
